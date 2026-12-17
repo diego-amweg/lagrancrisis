@@ -1,0 +1,2594 @@
+{
+  "date": "2026-12-17",
+  "cadena_de_razonamiento": "Eje externo: la renovación del swap, el respaldo de Bessent y el desembolso del FMI explican la baja del riesgo país y el rebote de los bonos, mientras las compras del BCRA sostienen las reservas. Eje monetario: la suba de tasas acompaña las compras y encarece el crédito. Eje cambiario: el oficial cedió a $1.645, pero el FMI reclama flexibilidad y advierte atraso del peso. Eje real: recesión técnica y salarios que pierden contra la inflación de octubre, con IPC de noviembre en 1,5%. Riesgo de fondo: vencimientos 2027 y falta de acceso a mercados internacionales.",
+  "resumen_ejecutivo": "El riesgo país perforó los 900 puntos el 16 de diciembre y los bonos rebotaron hasta 4%, impulsados por la renovación del swap de US$20.000 millones con el Tesoro de EE.UU., el respaldo de Bessent y el desembolso de u$s900 millones del FMI, que incluyó una dispensa por el incumplimiento de la meta fiscal de junio. El BCRA compró USD 175 millones, la mayor cifra en dos meses, y acumula cerca de USD 17.000 millones en 2026. La contracara fue la suba de tasas: la tasa de depósitos mayoristas superó el 25%. El dólar oficial bajó a $1.645 en el Banco Nación y el mayorista a $1.618, mientras el FMI pidió flexibilidad cambiaria y menor intervención. En actividad, el Indec confirmó una caída de 1,6% del PBI en el tercer trimestre. Caputo busca USD 6.400 millones en organismos para cubrir vencimientos de 2027 que rondan USD 30.000 millones.",
+  "noticias_destacadas": [
+    {
+      "id_referencia": "01",
+      "headline": "La tasa de depósitos mayoristas superó el 25% tras volver a subir",
+      "summary": "La tasa de depósitos mayoristas, que estaba por debajo del 24% a principios de mes, volvió a subir para superar el 25%. La suba encarece el crédito.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "TASAS"
+      ],
+      "tags": [
+        "Tasas de interés",
+        "Crédito"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/pese-a-la-baja-de-la-inflacion-volvieron-a-subir-las-tasas-como-impacta-en-plazos-fijos-y-creditos/",
+      "source_datetime": "2026-12-16T09:00:01+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "02",
+      "headline": "El BCRA ajustó la banda cambiaria para el próximo mes",
+      "summary": "El BCRA ajustó los límites del margen de flotación del tipo de cambio oficial para el próximo mes, a partir del dato de IPC de noviembre.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Banda cambiaria",
+        "BCRA",
+        "Tipo de cambio"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/actualizacion-de-la-banda-cambiaria-a-cuanto-puede-llegar-el-dolar-en-enero-sin-intervencion-del-nid16122026/",
+      "source_datetime": "2026-12-16T18:33:08+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "03",
+      "headline": "El FMI pidió flexibilidad cambiaria y alertó por el atraso del peso",
+      "summary": "Tras el regreso del BCRA a futuros y el salto de la cobertura en dollar-linked, el FMI reclamó flexibilidad cambiaria y alertó por el atraso del peso. El organismo condicionó el fin del cepo a empresas.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "FMI",
+        "Cepo",
+        "Tipo de cambio"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-fmi-puso-limites-a-las-intervenciones-en-el-dolar-y-pidio-que-no-se-use-como-ancla-contra-la-inflacion-aR9ub5V0PJX5",
+      "source_datetime": "2026-12-16T11:00:31+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "04",
+      "headline": "Bonos argentinos rebotaron hasta 4% y riesgo país bajó a 877 puntos",
+      "summary": "Los bonos argentinos rebotaron hasta 4%. El riesgo país cayó 71 puntos a 877 unidades, mínimo en un mes. El BCRA compró USD 175 millones y el dólar cayó a $1.645 en el Banco Nación.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Bonos",
+        "BCRA"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
+      "source_datetime": "2026-12-16T22:53:49+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "05",
+      "headline": "BCRA compró u$s 175 millones, la cifra más alta en dos meses",
+      "summary": "El BCRA compró u$s 175 millones este miércoles, la cifra más alta de dólares en dos meses, y acumula u$s 17.000 millones en 2026. La contracara fue la suba de tasas de interés.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "TASAS"
+      ],
+      "tags": [
+        "BCRA",
+        "Compras de dólares",
+        "Tasas de interés"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/el-bcra-compro-cifra-mas-alta-de-dolares-en-dos-meses-y-ya-acumula-us-17000-millones-en-2026/",
+      "source_datetime": "2026-12-16T22:30:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "06",
+      "headline": "Riesgo país perforó los 900 puntos; analistas condicionan una baja sostenida",
+      "summary": "El riesgo país perforó los 900 puntos. Entre los impulsores figuran el respaldo de EEUU, el desembolso del FMI y las expectativas de recompra de deuda. Para los analistas, una baja sostenida dependerá de la acumulación de reservas, el crecimiento y las definiciones sobre el financiamiento de 2027.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "Riesgo país",
+        "FMI",
+        "Reservas"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-riesgo-pais-perforo-los-900-puntos-pero-la-baja-todavia-tiene-sabor-a-poco-aGuAE4F69sWu",
+      "source_datetime": "2026-12-16T16:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "08",
+      "headline": "La actividad empresarial de EEUU se desacelera en diciembre",
+      "summary": "La actividad empresarial de EEUU se desacelera en diciembre y la producción manufacturera se contrae. Los precios de los insumos continuaron al alza y las empresas tienen dificultades para trasladar costos a clientes. La encuesta anticipa un fuerte freno de la economía en el cuarto trimestre.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES",
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Estados Unidos",
+        "Actividad económica",
+        "Manufactura"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/la-actividad-empresarial-eeuu-se-desacelera-diciembre-y-la-produccion-manufacturera-se-contrae-n6356575",
+      "source_datetime": "2026-12-16T17:51:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "09",
+      "headline": "Bonos extienden recuperación tras respaldo de Bessent y compras del BCRA",
+      "summary": "Los bonos argentinos extendieron su recuperación tras el respaldo de Scott Bessent y las compras del Banco Central. Las compras permitieron rozar el objetivo anual de reservas.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Bonos",
+        "Reservas",
+        "Scott Bessent"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/",
+      "source_datetime": "2026-12-17T05:43:05+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "10",
+      "headline": "FMI pide sumar reservas al BCRA y limitar la intervención cambiaria",
+      "summary": "El equipo técnico del FMI pidió sumar más reservas al BCRA y limitar la intervención sobre el mercado cambiario. Anticipa volatilidad en 2027 y que continuará el cepo.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "FMI",
+        "Reservas",
+        "Cepo"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/elogios-advertencias-por-el-dolar-y-riesgo-2027-que-dice-la-letra-chica-de-la-ultima-revision-del-nid16122026/",
+      "source_datetime": "2026-12-16T21:56:11+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "11",
+      "headline": "Mainardi (PIN Capital) analiza la evolución del dólar y las intervenciones del BCRA",
+      "summary": "Walter Mainardi, de PIN Capital, analizó la evolución del dólar y las últimas intervenciones del Banco Central.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar",
+        "BCRA",
+        "Análisis"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-como-pueden-influir-las-compras-de-reservas-del-bcra-en-la-estabilidad-cambiaria-a0em18f3xgdl",
+      "source_datetime": "2026-12-16T22:36:10+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "12",
+      "headline": "Dólar oficial en $1645 y blue en $1700 para la venta",
+      "summary": "El dólar oficial operó a $1645 para la venta en el Banco Nación. El dólar blue se ubicó en los $1700 para la misma operación, con cotización del miércoles 16 de diciembre.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar oficial",
+        "Dólar blue",
+        "Cotización"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/",
+      "source_datetime": "2026-12-16T20:45:57+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "13",
+      "headline": "BCRA compró USD 175 millones y reservas brutas superaron USD 50.000 millones",
+      "summary": "El BCRA adquirió USD 175 millones este miércoles, la mayor compra de dólares en dos meses, y suma casi USD 17.000 millones en 2026. Las reservas internacionales brutas volvieron a subir y quedaron por encima de los USD 50.000 millones.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "BCRA",
+        "Reservas",
+        "Compras de dólares"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/",
+      "source_datetime": "2026-12-16T20:45:52+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "14",
+      "headline": "Cotizaciones del dólar blue, oficial, CCL y MEP para el jueves 17 de diciembre",
+      "summary": "Cotizaciones del dólar blue, oficial, CCL y MEP correspondientes al jueves 17 de diciembre, con mención de la brecha cambiaria.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar blue",
+        "CCL",
+        "MEP"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-jueves-17-de-diciembre-con-el-mep-y-el-ccl/",
+      "source_datetime": "2026-12-17T03:01:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "15",
+      "headline": "Dólar blue volvió a bajar en el cierre del miércoles 16 de diciembre",
+      "summary": "El dólar blue volvió a bajar en la cotización de cierre del miércoles 16 de diciembre, con MEP y CCL. Se menciona la brecha cambiaria.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar blue",
+        "MEP",
+        "CCL"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-16-de-diciembre-con-el-mep-y-el-ccl/",
+      "source_datetime": "2026-12-16T17:52:07+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "16",
+      "headline": "Caputo analiza con el Tesoro de EEUU una recompra de bonos soberanos",
+      "summary": "El ministro Caputo confirmó que analiza con el Tesoro estadounidense una operación sobre bonos soberanos. El acuerdo de monedas por US$ 20.000 millones se extendió hasta el año electoral.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Caputo",
+        "Swap",
+        "Deuda soberana"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/tras-la-renovacion-del-swap-con-ee.-uu.-caputo-negocia-una-recompra-de-deuda-para-bajar-el-riesgo-pais-aibmc9I8sgix",
+      "source_datetime": "2026-12-16T11:20:46+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "17",
+      "headline": "El FMI borró las emisiones internacionales de sus proyecciones hasta 2028",
+      "summary": "El FMI borró de sus proyecciones las emisiones internacionales hasta 2028 y deslizó la opción de una operación 'integral y anticipada' de pasivos. El Tesoro de EEUU apuntó a la curva 'retorcida' de los bonos, y el ministro confirmó que analiza una recompra.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "FMI",
+        "Deuda",
+        "Recompra"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-mensaje-de-washington-a-luis-caputo-sin-credito-externo-en-2027-el-plan-exige-reordenar-la-deuda-anqqP9O1xuky",
+      "source_datetime": "2026-12-16T10:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "18",
+      "headline": "Dólar blue volvió a subir tras el salto de $20 del lunes",
+      "summary": "El dólar blue volvió a subir tras el salto de $20 del lunes. Cotización referida al martes 15 de diciembre con MEP y CCL.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar blue",
+        "MEP",
+        "CCL"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-martes-15-de-diciembre-con-el-mep-y-el-ccl/",
+      "source_datetime": "2026-12-15T14:34:03+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "19",
+      "headline": "El IPC se ubicó en 1,5% en noviembre con presiones en varios rubros",
+      "summary": "El IPC se ubicó en 1,5% en noviembre. Algunas divisiones acumulan incrementos por arriba del promedio en el último año, y existen diferencias por regiones del país.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "TASAS"
+      ],
+      "tags": [
+        "Inflación",
+        "IPC",
+        "Precios"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/17/inflacion-de-servicios-cuanto-aumentaron-los-rubros-que-mas-presionan-en-el-bolsillo-de-los-argentinos-en-el-ultimo-ano/",
+      "source_datetime": "2026-12-17T05:44:21+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "20",
+      "headline": "El BCRA compró USD 276 millones en dos ruedas de diciembre",
+      "summary": "El BCRA adquirió USD 101 millones el martes y USD 175 millones el miércoles. La compra del miércoles es la mayor diaria en dos meses. En lo que va de diciembre acumula USD 470 millones. La operación coincide con el nuevo reclamo del FMI para sostener una acumulación ambiciosa de reservas.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "BCRA",
+        "Reservas",
+        "Compras de dólares"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-banco-central-compro-usd-276-millones-en-dos-ruedas-y-diciembre-ya-roza-el-total-de-compras-de-noviembre-at52T4l65Blr",
+      "source_datetime": "2026-12-16T22:10:27+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "22",
+      "headline": "La CEPAL recorta su proyección de crecimiento para Argentina",
+      "summary": "La CEPAL volvió a recortar su proyección de crecimiento para Argentina y prevé una suba del 1,9% para la región. La inflación y las tasas son las principales presiones para la región.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "TASAS"
+      ],
+      "tags": [
+        "CEPAL",
+        "Crecimiento",
+        "Inflación"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/la-cepal-volvio-recortar-su-proyeccion-crecimiento-argentina-y-preve-una-suba-del-19-la-region-n6356518",
+      "source_datetime": "2026-12-16T16:15:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "23",
+      "headline": "Sin acceso a mercados, la gestión enfrenta vencimientos de deuda 2027-2028",
+      "summary": "La gestión bajó la inflación y eliminó el cepo a personas, y alcanzó superávit fiscal. No logró volver a los mercados internacionales. El riesgo país volvió a rondar los 900 puntos. Tiene vencimientos por US$21.300 millones en 2027 y US$27.700 millones en 2028.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Deuda",
+        "Riesgo país",
+        "Vencimientos"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/contra-el-reloj-electoral-la-materia-pendiente-del-equipo-economico-de-milei-nid16122026/",
+      "source_datetime": "2026-12-16T18:15:18+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "24",
+      "headline": "El FMI prevé crecimiento de 3% para Argentina en 2027",
+      "summary": "El FMI prevé que la economía argentina crecerá 3% en 2027 y espera una baja de la inflación al 20%. Las reservas volvieron a superar los USD 50.000 millones con el desembolso.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "FMI",
+        "Crecimiento",
+        "Reservas"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/17/el-fmi-preve-que-la-economia-argentina-crecera-3-en-2027-cuales-serian-los-tres-motores-del-repunte/",
+      "source_datetime": "2026-12-17T05:45:07+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "25",
+      "headline": "Goldfajn elogia logros del Gobierno pero advierte sobre el crecimiento",
+      "summary": "Ilan Goldfajn elogió los logros del Gobierno y advirtió que 'el crecimiento todavía no llegó'. Participó del Americas Business Forum en Miami. Señaló: 'necesitamos que las pequeñas y medianas empresas comiencen a contratar y a generar actividad'.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "BID",
+        "Crecimiento",
+        "Pymes"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/el-presidente-del-bid-elogio-los-logros-del-gobierno-aunque-advirtio-que-el-crecimiento-todavia-no-nid16122026/",
+      "source_datetime": "2026-12-16T18:56:26+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "26",
+      "headline": "Pampa Energía consigue USD 1.585 millones para planta de urea",
+      "summary": "Pampa Energía consiguió USD 1.585 millones de organismos multilaterales y bancos para la planta de urea en Bahía Blanca. La inversión cubrirá casi el 70% del costo estipulado del proyecto. Busca industrializar gas de Vaca Muerta y elevar las ventas externas. El inicio operativo está previsto para fines de 2029.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "COMMODITIES",
+        "ACCIONES"
+      ],
+      "tags": [
+        "Pampa Energía",
+        "Vaca Muerta",
+        "Urea"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/pampa-energia-consiguio-usd-1585-millones-de-organismos-multilaterales-y-bancos-para-hacer-la-mayor-fabrica-de-urea-de-la-region/",
+      "source_datetime": "2026-12-16T22:26:24+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "27",
+      "headline": "El riesgo país se acerca a 900 puntos tras renovar el swap con el Tesoro",
+      "summary": "El riesgo país bajó y se acercó a los 900 puntos tras la renovación del swap con el Tesoro de EEUU. Las acciones argentinas tendieron a la baja en Wall Street y en la Bolsa porteña. El dólar oficial minorista cedió $5 hasta los $1645.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "ACCIONES",
+        "DOLAR"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Swap",
+        "Dólar oficial"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-tras-la-confirmacion-del-swap-con-el-tesoro-de-nid16122026/",
+      "source_datetime": "2026-12-16T17:37:56+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "31",
+      "headline": "Dólar oficial en bancos de la City este jueves 17 de diciembre",
+      "summary": "Cotización del dólar oficial en bancos de la City para el jueves 17 de diciembre, junto con el valor del blue y la brecha cambiaria.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar oficial",
+        "Brecha cambiaria",
+        "Blue"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-jueves-17-de-diciembre/",
+      "source_datetime": "2026-12-17T03:01:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "32",
+      "headline": "Indec confirma recesión técnica: PBI cayó 1,6% en el tercer trimestre",
+      "summary": "El Indec confirmó la recesión técnica: la economía se contrajo 1,6% en el tercer trimestre. El dato fue algo mejor que el estimador mensual, que esperaba una baja de 1,8%. Tras dos trimestres consecutivos de caída, analistas del BCRA proyectan un rebote de 1,5% para el cierre de 2026.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "ACCIONES",
+        "DOLAR"
+      ],
+      "tags": [
+        "Indec",
+        "Recesión técnica",
+        "PBI"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/",
+      "source_datetime": "2026-12-16T20:00:38+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "33",
+      "headline": "Dólar oficial baja por segundo día consecutivo en bancos",
+      "summary": "El dólar oficial bajó por segundo día consecutivo. Cotización en bancos correspondiente al miércoles 16 de diciembre.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar oficial",
+        "Bancos"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-miercoles-16-de-diciembre/",
+      "source_datetime": "2026-12-16T19:14:04+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "34",
+      "headline": "El real brasileño acumula depreciación de 1,7% en 2026",
+      "summary": "El real brasileño acumula una depreciación del 1,7% en 2026, en un escenario marcado por la volatilidad global. Un estudio del Bradesco identificó factores que explicaron los movimientos del tipo de cambio. El mercado prevé una baja en 2027.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Brasil",
+        "Real",
+        "Tipo de cambio"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/dolar-brasil-el-mercado-preve-una-baja-2027-pero-advierte-los-riesgos-el-real-n6356323",
+      "source_datetime": "2026-12-16T10:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "35",
+      "headline": "Industriales prevén para Brasil el menor crecimiento en siete años",
+      "summary": "Industriales prevén que el crecimiento de Brasil en 2027 será el menor en siete años. Atribuyen la desaceleración a las altas tasas de interés, el endeudamiento de las familias y una caída en la cosecha agrícola por El Niño.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "TASAS",
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Brasil",
+        "Crecimiento",
+        "Tasas de interés"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/america/america-latina/2026/12/16/los-industriales-preven-que-el-crecimiento-de-brasil-en-2027-sera-el-menor-en-siete-anos/",
+      "source_datetime": "2026-12-16T15:55:18+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "36",
+      "headline": "Bonos CER rinden más por riesgo electoral y factor estacional",
+      "summary": "El mercado de bonos en pesos incorpora el riesgo electoral, junto con la llegada de fin de año y el factor estacional que presionan a los bonos CER.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "Bonos CER",
+        "Riesgo electoral",
+        "Tasas"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/los-bonos-cer-rinden-mas-por-que-suben-las-tasas-y-que-recomienda-el-mercado/",
+      "source_datetime": "2026-12-15T17:11:10+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "37",
+      "headline": "Dólar oficial cierra a la baja en la segunda rueda de la semana",
+      "summary": "Cotización del dólar oficial en bancos correspondiente al martes 15 de diciembre.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar oficial",
+        "Bancos"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-martes-15-de-diciembre/",
+      "source_datetime": "2026-12-15T14:29:38+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "38",
+      "headline": "El BCRA suma USD 175 millones en compras y acumula USD 16.960 millones",
+      "summary": "El BCRA sumó US$175 millones en compra de reservas. El acumulado en el año asciende a US$16.960 millones. El BCRA está a un paso de cumplir su meta máxima.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "BCRA",
+        "Compra de reservas",
+        "Meta"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/el-bcra-acelera-la-compra-de-reservas-y-esta-a-un-paso-de-cumplir-su-meta-maxima-nid16122026/",
+      "source_datetime": "2026-12-16T20:54:32+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "39",
+      "headline": "Consultoras ven 2026 prácticamente estancado con crecimiento de 0,6%",
+      "summary": "El Indec confirmó la recesión en el tercer trimestre del año, tras dos trimestres consecutivos de caída. Consultoras esperan mejora de actividad entre octubre y diciembre. El crecimiento promedio de 2026 rondaría 0,6%.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Recesión",
+        "Actividad",
+        "Crecimiento 2026"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/tras-confirmarse-la-recesion-en-el-tercer-trimestre-del-ano-la-economia-terminaria-2026-practicamente-estancada-ae5kO6z1E7QD",
+      "source_datetime": "2026-12-16T21:16:18+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "40",
+      "headline": "El PBI cayó 1,6% en el tercer trimestre y se confirma la recesión técnica",
+      "summary": "El PBI cayó 1,6% en el tercer trimestre, segunda contracción trimestral consecutiva. En la comparación interanual, la actividad retrocedió 1,3%.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "PBI",
+        "Recesión técnica",
+        "Actividad"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/la-economia-cayo-16-en-el-tercer-trimestre-y-se-confirmo-la-recesion-tecnica-nid16122026/",
+      "source_datetime": "2026-12-16T19:09:09+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "41",
+      "headline": "La economía entra en recesión técnica tras caer en el tercer trimestre",
+      "summary": "La economía entró en recesión técnica tras la caída de 1,6% en el tercer trimestre. El PBI del segundo trimestre cayó 0,6%.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Recesión técnica",
+        "PBI",
+        "Indec"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/segun-el-indec-la-economia-entro-en-recesion-tras-caer-en-el-tercer-trimestre-del-ano-ayPmQ2m63kbi",
+      "source_datetime": "2026-12-16T19:06:46+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "42",
+      "headline": "Salarios privados registrados perdieron contra la inflación en octubre",
+      "summary": "Los sueldos privados registrados aumentaron 2,1% en octubre, frente al 2,2% que subieron los precios. Según Iaraf, el poder de compra se ubica 2,4% por debajo del de noviembre de 2023.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Salarios",
+        "Inflación",
+        "Indec"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/los-salarios-privados-registrados-perdieron-contra-la-inflacion-en-octubre-nid16122026/",
+      "source_datetime": "2026-12-16T19:27:45+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "43",
+      "headline": "Salarios registrados perdieron contra la inflación; estatales le ganan en el año",
+      "summary": "Los salarios registrados aumentaron 2,1% en octubre y perdieron contra la inflación. En el acumulado del año los sueldos estatales le ganan a los precios, mientras que los trabajadores privados siguen en desventaja.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Salarios",
+        "Inflación",
+        "Sector público"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/los-salarios-registrados-aumentaron-21-en-octubre-y-perdieron-contra-la-inflacion/",
+      "source_datetime": "2026-12-16T20:22:19+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "45",
+      "headline": "Con canasta actualizada, la inflación de noviembre habría sido mayor",
+      "summary": "El Indec informó una inflación de noviembre de 1,5%. El Gobierno postergó un nuevo índice de precios y, según estimaciones privadas, con la canasta actualizada la inflación habría sido mayor.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "TASAS",
+        "BONOS"
+      ],
+      "tags": [
+        "Inflación",
+        "Indec",
+        "Índice de precios"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/a-cuanto-habria-llegado-la-inflacion-de-noviembre-con-el-nuevo-indice-de-precios-que-el-gobierno-postergo/",
+      "source_datetime": "2026-12-16T11:17:09+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "46",
+      "headline": "Cotización del dólar hoy: oficial, blue, CCL y MEP del miércoles 16 de diciembre",
+      "summary": "Se publica la cotización minuto a minuto del dólar del miércoles 16 de diciembre. El seguimiento incluye dólar blue, dólar oficial, CCL y MEP.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar",
+        "Dólar blue",
+        "CCL",
+        "MEP"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/dolar-hoy-y-dolar-blue-hoy-cual-es-la-cotizacion-del-miercoles-16-de-diciembre-minuto-a-minuto/",
+      "source_datetime": "2026-12-17T00:31:21+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "47",
+      "headline": "Sube el dólar en el mundo y el tipo de cambio argentino se acerca a máximos",
+      "summary": "Sube el dólar en el mundo. El tipo de cambio en Argentina se ubica cerca de máximos, y se mencionan estrategias de cobertura recomendadas en el mercado.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar global",
+        "Tipo de cambio",
+        "Cobertura"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/super-dolar-global-que-estrategias-de-cobertura-recomiendan-en-el-mercado/",
+      "source_datetime": "2026-12-16T15:28:58+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "48",
+      "headline": "Riesgo país cae tras la renovación del swap con el Tesoro de EE.UU.",
+      "summary": "El riesgo país cae en respuesta a la renovación del swap con el Tesoro de EEUU y las acciones argentinas suben en Wall Street. El indicador de JP Morgan volvió a acercarse a los 900 puntos básicos. Hay expectativas sobre el uso de los fondos para recomprar bonos de la deuda.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "ACCIONES"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Swap",
+        "Wall Street"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-riesgo-pais-de-la-argentina-cae-en-respuesta-a-la-renovacion-del-swap-con-el-tesoro-de-eeuu/",
+      "source_datetime": "2026-12-16T18:34:33+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "49",
+      "headline": "Intereses de deuda fuera del resultado fiscal equivalen a 1,5% del PBI, según el FMI",
+      "summary": "Los intereses de deuda que el Gobierno no cuenta para el resultado fiscal representan 1,5% del PBI, según el FMI. El organismo recomienda un reconocimiento transparente de la factura total de intereses.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "FMI",
+        "Intereses",
+        "Deuda pública"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/los-intereses-deuda-que-el-gobierno-no-cuenta-el-resultado-fiscal-representan-el-15-del-pbi-segun-el-fmi-n6356613",
+      "source_datetime": "2026-12-16T19:05:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "50",
+      "headline": "Jefe del BID respalda a Milei con u$s6.000 millones y advierte sobre el empleo",
+      "summary": "El jefe del BID respaldó a Javier Milei con otros u$s6.000 millones y destacó las reformas del mandatario. Reconoció que el crecimiento todavía no llegó al sector que más empleo genera.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "BID",
+        "Javier Milei",
+        "Empleo"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/el-jefe-del-bid-respaldo-javier-milei-otros-us6000-millones-pero-advirtio-el-crecimiento-todavia-no-llego-n6356708",
+      "source_datetime": "2026-12-16T21:46:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "51",
+      "headline": "FMI: reforma tributaria se posterga a 2028 y subirá la carga en algunos sectores",
+      "summary": "El tratamiento de la reforma tributaria se posterga para 2028 por el escenario electoral de 2027. Subirá la carga fiscal a algunos sectores y las autoridades se comprometen a arrancar con una reducción del gasto tributario.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "FMI",
+        "Reforma tributaria",
+        "Gasto tributario"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/fmi-el-tratamiento-la-reforma-tributaria-se-posterga-2028-y-subira-la-carga-fiscal-algunos-sectores-n6356411",
+      "source_datetime": "2026-12-16T14:09:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "52",
+      "headline": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre",
+      "summary": "El PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome de la inversión. Son dos trimestres consecutivos en baja, tal como había adelantado el EMAE. En los primeros nueve meses del año apenas creció 1% contra el mismo período de 2025.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "PBI",
+        "Recesión",
+        "Inversión"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636",
+      "source_datetime": "2026-12-16T19:20:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "53",
+      "headline": "Salario registrado vuelve a perder contra la inflación en octubre",
+      "summary": "El salario registrado perdió contra la inflación en octubre y acumula una caída de 7,1% en la era de Javier Milei. El sector público acumula una pérdida de 15,5% desde noviembre de 2023, y los privados registrados retroceden 2,4%.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Salarios",
+        "Inflación",
+        "Javier Milei"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/el-salario-registrado-volvio-perder-terreno-contra-la-inflacion-octubre-n6356637",
+      "source_datetime": "2026-12-16T19:08:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "55",
+      "headline": "Salarios perdieron contra la inflación de octubre según el Indec",
+      "summary": "Los salarios perdieron contra la inflación de octubre según el Indec. Los salarios privados registrados, del sector público y en negro se ubicaron por debajo del 2,2%.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Salarios",
+        "Inflación",
+        "Indec"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/los-salarios-perdieron-contra-la-inflacion-de-octubre-segun-el-indec-aVnXd2a9C2rk",
+      "source_datetime": "2026-12-16T19:26:33+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "58",
+      "headline": "Caputo reacciona a la recesión técnica y descarta un plan platita",
+      "summary": "Luis Caputo reaccionó a la recesión técnica oficializada por el Indec y rechaza un eventual plan platita.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Caputo",
+        "Recesión técnica",
+        "Indec"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
+      "source_datetime": "2026-12-17T00:57:07+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "61",
+      "headline": "Industria del caucho: presión impositiva e importaciones complican la producción",
+      "summary": "Patricia Malnati describió dificultades de la industria del caucho en RDEco. Señaló la presión impositiva y la competencia de los productos importados como factores que complican la producción nacional.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Industria",
+        "Pymes",
+        "Importaciones"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-es-muy-dificil-sostener-el-empleo-la-preocupacion-de-una-empresaria-industrial-por-la-situacion-de-las-pymes-aI1ev0F7557c",
+      "source_datetime": "2026-12-16T21:51:24+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "62",
+      "headline": "AISA Group anuncia inversión de US$500 millones en la mina Gualcamayo",
+      "summary": "AISA Group, dueño de la mina Gualcamayo, anunció un plan de expansión hasta 2031 con una inversión de US$500 millones. El plan apunta a aumentar la producción y fortalecer el perfil exportador.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Minería",
+        "Inversiones",
+        "Exportaciones"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/negocios/un-grupo-invierte-us500-millones-para-expandir-sus-negocios-en-la-argentina-nid16122026/",
+      "source_datetime": "2026-12-16T19:11:33+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "63",
+      "headline": "Caputo ratifica el rumbo y descarta un plan platita tras la recesión técnica",
+      "summary": "El Indec informó una caída de 1,6% entre julio y septiembre. Caputo ratificó el rumbo económico del Gobierno y descartó la implementación de un plan platita.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Caputo",
+        "Recesión técnica",
+        "PBI"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/",
+      "source_datetime": "2026-12-16T21:29:39+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "65",
+      "headline": "Vaca Muerta marca récord pero Wall Street castiga a las energéticas",
+      "summary": "El crecimiento de la producción de hidrocarburos continúa, mientras el desempeño bursátil de las compañías energéticas contrasta con la producción. El artículo menciona escenarios proyectados por el mercado.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES",
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Vaca Muerta",
+        "Energía",
+        "Wall Street"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/vaca-muerta-marca-record-pero-wall-street-castiga-a-las-acciones-energeticas-que-condiciona-la-rentabilidad/",
+      "source_datetime": "2026-12-15T13:56:30+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "67",
+      "headline": "Bessent respalda al Gobierno de Milei y vuelve a hablar del swap de US$20.000 millones",
+      "summary": "Bessent mantuvo un encuentro con Luis Caputo y volvió a hablar del swap por USD 20.000 millones. Elogió el programa económico libertario.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "Bessent",
+        "Swap",
+        "Tesoro de EE.UU."
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/scott-bessent-respaldo-otra-vez-al-gobierno-milei-es-unico-llego-con-una-agenda-radical-y-mantuvo-el-rumbo/",
+      "source_datetime": "2026-12-16T21:10:43+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "69",
+      "headline": "El FMI traslada al próximo gobierno un mayor recorte de subsidios energéticos",
+      "summary": "El FMI se refirió a la tercera revisión del acuerdo. El calendario electoral moderará el ritmo de la poda tarifaria para 2027 y agendó las reformas más duras a partir de 2028. El gasto caería casi a la mitad en un solo año.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "ACCIONES"
+      ],
+      "tags": [
+        "FMI",
+        "Subsidios energéticos",
+        "Tarifas"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-fmi-traslada-al-proximo-gobierno-un-mayor-recorte-en-los-subsidios-energeticos-aPBng5D3UrXi",
+      "source_datetime": "2026-12-16T16:18:25+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "71",
+      "headline": "Goldfajn elogia la consolidación fiscal de Milei y marca pendientes en pymes",
+      "summary": "Ilan Goldfajn, presidente del BID, habló desde Miami. Elogió la consolidación fiscal lograda por Milei y señaló que las pymes son el eslabón pendiente para el despegue del empleo. Reclamó consistencia en las políticas económicas.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "BID",
+        "Consolidación fiscal",
+        "Empleo"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-presidente-del-bid-defendio-el-rumbo-economico-de-milei-pero-aseguro-que-el-crecimiento-aun-no-llego/",
+      "source_datetime": "2026-12-16T21:06:31+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "72",
+      "headline": "Bessent elogia a Milei y explica la extensión del swap con Argentina",
+      "summary": "El secretario del Tesoro afirmó que Argentina es parte fundamental de la estrategia para el hemisferio occidental de Trump. Dijo que el Presidente tiene una firmeza admirable. Explicó las razones por las que EE.UU. decidió extender el swap con Argentina.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "Bessent",
+        "Swap",
+        "Estados Unidos"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/bessent-elogio-a-milei-y-explico-las-razones-por-las-que-eeuu-decidio-extender-el-swap-con-la-nid16122026/",
+      "source_datetime": "2026-12-16T20:25:08+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "74",
+      "headline": "Industriales cuestionan Ingresos Brutos y tasas municipales en RDEco",
+      "summary": "Karín Rodríguez, Luciana Blasucci y Patricia Malnati participaron en RDEco. Cuestionaron el peso de los impuestos provinciales y de las tasas municipales sobre las industrias. Presentaron propuestas para reducir la carga tributaria.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Ingresos Brutos",
+        "Tasas municipales",
+        "Industria"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-cuanto-pagan-las-pymes-en-ingresos-brutos-y-tasas-municipales-aN0dj4o3Eh79",
+      "source_datetime": "2026-12-16T22:05:58+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "76",
+      "headline": "Riesgo país perfora los 900 puntos y los bonos suben más de 2%",
+      "summary": "El riesgo país perforó los 900 puntos y los bonos argentinos treparon más de 2%. La renta fija busca extender el rebote de los últimos días.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Bonos"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/cae-el-riesgo-pais-y-suben-los-bonos-argentinos-tras-guinos-de-bessent-que-espera-ahora-el-mercado/",
+      "source_datetime": "2026-12-16T21:37:42+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "77",
+      "headline": "Fracasa la negociación entre Lácteos Verónica y Molfino Hermanos",
+      "summary": "La láctea está en concurso preventivo iniciado en agosto y sus deudas alcanzan casi $16.000 millones. Fracasó la negociación entre Lácteos Verónica y Molfino Hermanos, que buscaba reactivar dos plantas paradas.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Lácteos Verónica",
+        "Concurso preventivo"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/se-agrava-la-crisis-de-una-lactea-de-santa-fe-fracaso-la-negociacion-que-buscaba-reactivar-dos-plantas-paradas/",
+      "source_datetime": "2026-12-16T19:58:31+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "78",
+      "headline": "Canadá veta venta de proyecto de litio en Salta a firma china",
+      "summary": "Ottawa vetó el traspaso del proyecto Arizaro de Lithium Chile a la firma China Union Holdings. Se invocaron argumentos de seguridad nacional. La minera quedó sin fondos para saldar un reclamo de US$ 13 millones de REMSa.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "COMMODITIES",
+        "ACCIONES"
+      ],
+      "tags": [
+        "Litio",
+        "Arizaro",
+        "Seguridad nacional"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/canada-freno-una-venta-de-un-proyecto-de-litio-en-salta-a-capitales-chinos-y-dejo-una-deuda-con-la-provincia-asAMd2E9WG0k",
+      "source_datetime": "2026-12-16T19:39:23+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "79",
+      "headline": "El Banco Central no dejará de existir, pero se acotará su accionar",
+      "summary": "El Banco Central no dejará de existir, pero acotar su accionar frente a los gobiernos de turno es considerado una buena noticia.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Banco Central",
+        "Gobiernos"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/banco-central-uno-solo-objetivo-pero-que-objetivo-nid16122026/",
+      "source_datetime": "2026-12-16T20:18:36+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "82",
+      "headline": "Dólar mayorista baja a $1.618 y el Banco Nación lo vende a $1.645",
+      "summary": "El dólar mayorista cedió a $1.618 y cayó a $1.645 al público en el Banco Nación. También bajaron el dólar blue y el dólar futuro.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Dólar mayorista",
+        "Dólar blue",
+        "Dólar futuro"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-dolar-bajo-por-segundo-dia-cuales-son-los-cuatro-factores-de-corto-plazo-que-favorecen-la-renovada-calma-cambiaria/",
+      "source_datetime": "2026-12-16T19:10:41+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "87",
+      "headline": "Banco Central de Paraguay prevé un PBI de 3,5% en 2027",
+      "summary": "El Banco Central de Paraguay prevé que el PBI se desacelere al 3,5% en 2027. La institución atribuye la moderación a la intervención de Ueno Bank y a los efectos climáticos de El Niño.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Paraguay",
+        "PBI",
+        "El Niño"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/america/america-latina/2026/12/16/el-banco-central-de-paraguay-preve-que-el-pbi-se-desacelere-al-35-en-2027/",
+      "source_datetime": "2026-12-16T16:53:41+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "88",
+      "headline": "El BCRA compra u$s 101 millones tras tres jornadas sin intervenir",
+      "summary": "El Central compró u$s 101 millones, tras tres jornadas sin intervención en el mercado de cambios. Las compras acumuladas se acercan a u$s 17.000 millones.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "BCRA",
+        "Compras de dólares",
+        "Reservas"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/el-bcra-volvio-a-comprar-dolares-y-las-reservas-superaron-los-us-50000-millones/",
+      "source_datetime": "2026-12-16T11:56:01+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "90",
+      "headline": "Laspina sostiene que la economía encontró un piso y señala a Ingresos Brutos",
+      "summary": "Luciano Laspina, economista y director de CIPPEC, analizó la baja de inflación y la caída del empleo formal. Señaló que ingresos brutos es el principal obstáculo para la formalización. Afirmó que la economía encontró un piso.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Laspina",
+        "Ingresos Brutos",
+        "Empleo formal"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/para-luciano-laspina-la-economia-argentina-encontro-un-piso-y-marco-el-requisito-clave-para-crecer-en-2027/",
+      "source_datetime": "2026-12-16T18:09:32+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "91",
+      "headline": "El FMI reclama por tercera vez publicar ponderaciones de consumo de inflación",
+      "summary": "El Fondo reclamó por tercera vez que se publiquen los datos con las ponderaciones de consumo vigentes. El pedido se da en medio de la discusión sobre cómo medir la pobreza.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "FMI",
+        "Inflación",
+        "Pobreza"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-fmi-volvio-a-presionar-a-caputo-para-que-actualice-la-medicion-de-la-inflacion-abdsc4f8nK2L",
+      "source_datetime": "2026-12-16T14:54:21+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "92",
+      "headline": "El Merval encadena cinco ruedas de subas y crecen las dudas sobre el rebote",
+      "summary": "El Merval encadenó cinco ruedas de subas. El desacople con la renta fija y la incertidumbre por vencimientos de deuda ponen en duda la sostenibilidad de la recuperación.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES",
+        "BONOS"
+      ],
+      "tags": [
+        "Merval",
+        "Vencimientos de deuda",
+        "Renta fija"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/las-acciones-recuperan-terreno-cuanto-puede-durar-el-rebote-y-las-que-tienen-mas-potencial/",
+      "source_datetime": "2026-12-16T11:45:14+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "94",
+      "headline": "Riesgo país retrocede 5,1% por swap con EE.UU. y posible recompra",
+      "summary": "El indicador de JP Morgan retrocede 5,1% en las primeras operaciones del 16 de diciembre. La renovación del swap con Estados Unidos y la posibilidad de una recompra de deuda soberana generan expectativas entre los inversores.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Swap",
+        "Recompra de deuda"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-riesgo-pais-a-punto-de-perforar-los-900-puntos-tras-las-senales-de-respaldo-financiero-de-ee.uu.-a7bLt6z0Z0jo",
+      "source_datetime": "2026-12-16T13:23:53+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "95",
+      "headline": "Bonos soberanos repuntan y el riesgo país llega a 947 puntos básicos",
+      "summary": "El repunte de los bonos soberanos llevó al riesgo país a 947 puntos básicos. El Merval encadenó su quinta rueda consecutiva de ganancias. El repunte se dio tras la cumbre Caputo-Bessent.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "ACCIONES"
+      ],
+      "tags": [
+        "Riesgo país",
+        "Bonos",
+        "Merval"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/bajo-del-riesgo-pais-expectativa-por-la-ayuda-de-bessent-les-dio-aire-a-los-bonos-y-acciones/",
+      "source_datetime": "2026-12-15T22:15:12+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "96",
+      "headline": "Bonos pasan de descontar reelección de Milei a un escenario más abierto",
+      "summary": "Los bonos argentinos pasaron de descontar una reelección de Javier Milei casi segura a un escenario más abierto.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS"
+      ],
+      "tags": [
+        "Bonos",
+        "Elecciones",
+        "Milei"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/el-mercado-ve-a-milei-y-a-la-oposicion-empatados-que-descuentan-los-bonos/",
+      "source_datetime": "2026-12-15T13:36:49+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "97",
+      "headline": "El consumo de carne vacuna cae 10,9% en el año",
+      "summary": "El consumo de carne vacuna cayó 10,9% en el año y el consumo por habitante se ubicó en 44,4 kilos anuales. La demanda interna se redujo mientras crecieron las exportaciones y cayó la producción.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Carne vacuna",
+        "Exportaciones",
+        "Producción"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-consumo-de-carne-vacuna-cayo-109-en-el-ano-y-toco-el-nivel-mas-bajo-de-las-ultimas-dos-decadas/",
+      "source_datetime": "2026-12-16T15:44:13+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "99",
+      "headline": "La producción local de autos perdió la mitad de su participación en tres años",
+      "summary": "Entre noviembre de 2023 y noviembre de 2026 las ventas de autos aumentaron 20,1%, pero la industria nacional cayó un 50% en participación.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Autos",
+        "Industria",
+        "Producción"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/la-produccion-local-de-autos-perdio-la-mitad-de-su-participacion-en-tres-anos-los-modelos-argentinos-mas-perjudicados/",
+      "source_datetime": "2026-12-16T15:22:04+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "100",
+      "headline": "Obligaciones negociables como cobertura ante el riesgo electoral de 2027",
+      "summary": "Ante la incertidumbre política de 2027, las obligaciones negociables generan ingresos en moneda extranjera.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Obligaciones negociables",
+        "Dólar",
+        "Elecciones 2027"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/blindar-la-cartera-en-dolares-que-ons-elegir-ante-el-riesgo-electoral/",
+      "source_datetime": "2026-12-16T11:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "101",
+      "headline": "El factor electoral condiciona la elección entre pesos y dólares",
+      "summary": "El factor electoral condiciona las decisiones de los inversores en materia de posicionarse en pesos o en dólares.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "Dolarización",
+        "Inversores",
+        "Elecciones"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/la-dolarizacion-avanza-que-activos-eligen-los-inversores-para-cubrirse/",
+      "source_datetime": "2026-12-15T17:04:30+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "102",
+      "headline": "Timerman prevé que 2027 no será un año tranquilo ni de boom económico",
+      "summary": "El analista Javier Timerman afirmó que el 2027 no será un año tranquilo ni de boom económico. Advirtió que la incertidumbre política condicionará las decisiones de inversión y el desempeño de la actividad durante el próximo año.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Actividad económica",
+        "Inversión",
+        "Perspectivas 2027"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/para-el-analista-javier-timerman-el-2027-no-va-a-ser-un-ano-tranquilo-ni-de-boom-economico/",
+      "source_datetime": "2026-12-16T14:51:22+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "103",
+      "headline": "EEUU confirmó la continuidad del swap con Argentina por USD 20.000 millones",
+      "summary": "El Tesoro estadounidense confirmó la continuidad de la línea que ambos gobiernos habían acordado en octubre de 2025.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "Swap",
+        "Estados Unidos",
+        "Reservas"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/que-es-un-swap-de-monedas-y-como-funcionara-el-acuerdo-por-usd-20000-millones-que-renovaron-la-argentina-y-eeuu/",
+      "source_datetime": "2026-12-16T11:47:47+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "104",
+      "headline": "Artana: dejar correr gradualmente el dólar ayuda al sector transable",
+      "summary": "Artana considera que dejar correr gradualmente la cotización ayuda al sector transable. Según Artana, esto no compromete la estabilidad cambiaria.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Tipo de cambio",
+        "Sector transable",
+        "Estabilidad cambiaria"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/la-tesis-de-artana-sobre-el-dolar-por-que-una-suba-podria-proteger-a-la-economia-argentina-de-un-shock-externo/",
+      "source_datetime": "2026-12-15T16:55:58+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "105",
+      "headline": "Las siete magníficas pierden 7,5% en dólares en 2026",
+      "summary": "Las siete magníficas pierden 7,5% en dólares en 2026 y una de ellas gana casi 23%. Tuvieron desempeños dispares durante el año.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Siete magníficas",
+        "Acciones",
+        "Desempeño 2026"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/las-siete-magnificas-pierden-75-en-dolares-en-2026-pero-una-de-ellas-gana-casi-23/",
+      "source_datetime": "2026-12-15T15:18:23+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "107",
+      "headline": "JP Morgan espera un dólar fuerte para 2027 y pasa a neutral en la región",
+      "summary": "JP Morgan espera un dólar fuerte para 2027. En América latina el banco pasó del optimismo a una posición neutral.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "JP Morgan",
+        "Dólar",
+        "Perspectivas 2027"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/jp-morgan-espera-un-dolar-fuerte-para-2027-argentina-en-otro-partido/",
+      "source_datetime": "2026-12-15T15:01:55+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "109",
+      "headline": "FMI aprobó desembolso de u$s900 millones y dispensó incumplimiento fiscal",
+      "summary": "Georgieva destacó la estabilización y las reformas del Gobierno. El Fondo aprobó un desembolso de u$s900 millones, aunque concedió una dispensa por el incumplimiento de la meta fiscal de junio.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "DOLAR",
+        "BONOS"
+      ],
+      "tags": [
+        "FMI",
+        "Desembolso",
+        "Meta fiscal"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/kristalina-georgieva-celebro-los-avances-argentina-la-revision-del-fmi-n6356761",
+      "source_datetime": "2026-12-17T00:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "111",
+      "headline": "El empleo privado formal cae por 16º mes seguido",
+      "summary": "El empleo privado formal cayó por 16° mes seguido en septiembre y en ese lapso se perdieron casi 180.000 puestos. Tierra del Fuego, Santa Cruz y La Rioja registran caídas de entre 21% y 16% desde noviembre de 2023. El FMI pidió que las reformas se traduzcan en crecimiento y empleo.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Empleo",
+        "Empleo formal",
+        "FMI"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/el-empleo-privado-formal-cayo-16-mes-seguido-septiembre-ese-lapso-se-perdieron-casi-180000-puestos-n6356624",
+      "source_datetime": "2026-12-16T22:28:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "112",
+      "headline": "La industria operó por debajo del 60% de su capacidad en octubre",
+      "summary": "La industria nacional operó por debajo del 60% de su capacidad instalada en octubre. Cuatro de cada diez unidades productivas están ociosas.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Industria",
+        "Capacidad instalada",
+        "Actividad"
+      ],
+      "is_argentina": true,
+      "source_name": "Ámbito Financiero",
+      "source_url": "https://www.ambito.com/economia/la-industria-volvio-utilizar-menos-del-60-su-capacidad-instalada-octubre-segun-el-indec-n6356660",
+      "source_datetime": "2026-12-16T20:01:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "119",
+      "headline": "Pymes piden actualizar montos mínimos para ser agentes de retención",
+      "summary": "Las pymes reclaman actualizar los montos mínimos para ser agentes de retención. Cuestionan los costos administrativos de cumplir con las obligaciones de retención de impuestos nacionales y provinciales.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Pymes",
+        "Retenciones",
+        "Impuestos"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-por-que-las-pymes-reclaman-actualizar-los-montos-minimos-para-ser-agentes-de-retencion-aobh39m33IIa",
+      "source_datetime": "2026-12-16T23:09:37+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "123",
+      "headline": "Reforma laboral: efectos en pymes y preocupación por litigios",
+      "summary": "Luciana Blasucci y Patricia Malnati analizaron los posibles efectos de la reforma laboral en las pequeñas y medianas empresas. Los litigios siguen siendo una de las principales preocupaciones del sector por el impacto económico que pueden generar.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Reforma laboral",
+        "Pymes",
+        "Litigios"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-empresarias-analizaron-el-impacto-de-la-reforma-laboral-en-las-pequenas-y-medianas-empresas-ajCD51C6J3pl",
+      "source_datetime": "2026-12-16T22:50:05+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "127",
+      "headline": "Mercado de Canuelas: entrada de 8933 cabezas y novillos a $4400",
+      "summary": "Con una entrada de 8933 cabezas, se pagó $4400 por novillos. El Índice Novillo del Mercado Agroganadero quedó en $3755,341.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "COMMODITIES"
+      ],
+      "tags": [
+        "Hacienda",
+        "Vacunos",
+        "Mercado agroganadero"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/campo/vacunos-abundante-oferta-y-bajas-en-el-mercado-agroganadero-de-canuelas-nid16122026/",
+      "source_datetime": "2026-12-16T19:49:09+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "128",
+      "headline": "Suspensión de las PASO: la reforma reducirá costos operativos electorales",
+      "summary": "La reforma electoral aprobada por el Congreso reducirá costos operativos. Se busca acortar el período de incertidumbre política y financiera previo a los comicios de 2027.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "PASO",
+        "Reforma electoral",
+        "Elecciones 2027"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/17/cuanto-se-ahorra-el-gobierno-con-la-suspension-de-las-paso-y-el-factor-economico-detras-de-la-decision-politica/",
+      "source_datetime": "2026-12-17T05:44:39+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "129",
+      "headline": "Swap con EEUU no alcanzó para cambiar expectativas de inversores",
+      "summary": "Se renovó el swap por US$20.000 millones con Estados Unidos. Los inversores esperan señales concretas antes de aumentar su exposición a los activos argentinos.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS",
+        "DOLAR"
+      ],
+      "tags": [
+        "Swap",
+        "Inversores",
+        "Activos argentinos"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-por-que-el-swap-con-estados-unidos-no-alcanzo-para-cambiar-las-expectativas-de-los-inversores-aaGQF1H11ff1",
+      "source_datetime": "2026-12-16T22:21:28+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "132",
+      "headline": "Pampa Energía: estructuran crédito A/B Loan para proyecto en Bahía Blanca",
+      "summary": "La operación en Bahía Blanca fue estructurada por IFC, BID Invest y seis bancos internacionales. Es el mayor crédito A/B Loan de la historia argentina.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Pampa Energía",
+        "Financiamiento",
+        "Vaca Muerta"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/pampa-energia-consiguio-el-segundo-mayor-credito-para-un-proyecto-privado-para-industrializar-vaca-muerta-aAuUc9x0IpvG",
+      "source_datetime": "2026-12-16T22:19:38+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "136",
+      "headline": "Capacidad instalada de la industria cae a 59,3% en octubre",
+      "summary": "El indicador del Indec se ubicó en 59,3% en octubre y no pudo superar el registro de un año atrás, cuando había marcado 60,9%. Cuatro sectores operan por debajo del 50% y el indicador también cayó frente al mes anterior.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Industria",
+        "Capacidad instalada",
+        "Indec"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/volvio-a-caer-el-uso-de-las-maquinas-en-la-industria-y-cuatro-sectores-operan-por-debajo-del-50/",
+      "source_datetime": "2026-12-16T22:00:19+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "139",
+      "headline": "Costo del crédito y restricciones bancarias traban inversiones pyme",
+      "summary": "El costo del crédito y las restricciones bancarias dificultan las inversiones. También se analizó la necesidad de incorporar nuevas tecnologías en las industrias.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "TASAS"
+      ],
+      "tags": [
+        "Pymes",
+        "Crédito",
+        "Industria"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/el-credito-es-demasiado-caro-y-es-imposible-el-repago-en-rdeco-advirtieron-sobre-las-dificultades-de-las-pymes-aybVQ8k9vNoM",
+      "source_datetime": "2026-12-16T22:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "140",
+      "headline": "La Bolsa porteña cae y corta racha de cinco alzas consecutivas",
+      "summary": "La Bolsa porteña operó en baja y cortó una racha de cinco alzas consecutivas. El índice MSCI Merval descontó las subas de la mañana y cedió 1,3%. Los ADR pasaron a pérdidas en Wall Street.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Merval",
+        "Acciones",
+        "ADR"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/la-bolsa-portena-sube-por-sexta-rueda-consecutiva-luego-del-respaldo-financiero-del-tesoro-de-eeuu-y-el-fmi/",
+      "source_datetime": "2026-12-16T21:08:34+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "141",
+      "headline": "Empleo privado en blanco cae en septiembre y suma 16 meses de retroceso",
+      "summary": "El empleo privado en blanco volvió a caer en septiembre y acumula 16 meses de retroceso. Desde la llegada de Milei se perdieron casi 286.000 trabajos registrados en el sector privado.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Empleo",
+        "Trabajo registrado"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/el-empleo-privado-en-blanco-volvio-a-caer-en-septiembre-y-acumula-16-meses-de-retroceso-nid16122026/",
+      "source_datetime": "2026-12-16T18:27:27+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "142",
+      "headline": "La caída del Merval abre otro escenario para los inversores",
+      "summary": "La caída del Merval abrió otro escenario para los inversores. Un gigante de la City evalúa factores para definir su estrategia para el año electoral.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Merval",
+        "Acciones",
+        "Inversores"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/la-city-elige-las-cuatro-acciones-argentinas-definitivas-para-2027-se-viene-el-rebote/",
+      "source_datetime": "2026-12-16T15:52:25+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "143",
+      "headline": "La industria usa el 59,3% de su capacidad y no recupera dinamismo",
+      "summary": "La industria utilizó el 59,3% de su capacidad instalada y sigue sin recuperar dinamismo.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Industria",
+        "Capacidad instalada"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/mas-perfil/rdeco-la-industria-utilizo-el-593-de-su-capacidad-instalada-y-sigue-sin-recuperar-dinamismo-aBGIX0n08Z2k",
+      "source_datetime": "2026-12-16T21:26:16+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "144",
+      "headline": "Empleadores privados caen 2,8% interanual y suman 31 meses de retroceso",
+      "summary": "En septiembre, la cantidad de empleadores privados se redujo 2,8% interanual y el país perdió 13.673 firmas en comparación con el mismo mes de 2025. Son 31 meses consecutivos de retroceso y ninguna provincia muestra mejoras.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Empleo",
+        "Empresas",
+        "Provincias"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/la-caida-de-empresas-no-da-tregua-ya-son-31-meses-consecutivos-de-retroceso-y-ninguna-provincia-muestra-mejoras/",
+      "source_datetime": "2026-12-16T19:24:18+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "145",
+      "headline": "Gobierno prevé recortar exenciones y regímenes especiales",
+      "summary": "El Gobierno prevé recortar exenciones y regímenes especiales para abrir espacio a una baja gradual de los tributos que distorsionan el comercio exterior y las transacciones financieras.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Reforma tributaria",
+        "Impuestos"
+      ],
+      "is_argentina": true,
+      "source_name": "La Nación Economía",
+      "source_url": "https://www.lanacion.com.ar/economia/evasion-ingresos-brutos-e-impuestos-distorsivos-la-reforma-impositiva-que-asoma-en-el-ultimo-informe-nid16122026/",
+      "source_datetime": "2026-12-16T18:21:39+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "150",
+      "headline": "Comafi amplía emisión del Cedear de Nvidia y el papel cae a mínimo",
+      "summary": "Comafi amplió la emisión del Cedear de Nvidia por aumento de la demanda en la Bolsa local. El papel cayó ayer a su nivel mínimo desde marzo de 2025.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Cedear",
+        "Nvidia",
+        "Comafi"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/amplian-la-emision-del-cedear-de-nvidia-por-aumento-de-la-demanda-en-la-bolsa-local/",
+      "source_datetime": "2026-12-16T12:27:31+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "154",
+      "headline": "Crédito tiene mucho espacio para crecer en la Argentina, según banco digital",
+      "summary": "El crédito tiene muchísimo espacio para crecer en la Argentina. Juan Bruchou, CEO de un banco digital, cree que vamos hacia una banca cada vez más digital, personalizada e integrada a la vida cotidiana.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Crédito",
+        "Banca digital"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/el-credito-tiene-muchisimo-espacio-para-crecer-en-la-argentina-la-apuesta-del-ceo-de-un-banco-digital/",
+      "source_datetime": "2026-12-16T09:00:01+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "155",
+      "headline": "Industria opera al 59,3% en octubre y cinco sectores tienen máquinas paradas",
+      "summary": "La industria operó al 59,3% en octubre. Cinco sectores tienen más de la mitad de sus máquinas paradas. La industria metalmecánica fue una de las que más incidencia tuvo, con casi 6 de cada 10 máquinas ociosas.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Industria",
+        "Metalmecánica",
+        "Capacidad instalada"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/industria-el-uso-de-la-capacidad-instalada-cayo-al-593-en-octubre-aSV0k9v80wKG",
+      "source_datetime": "2026-12-16T20:42:47+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "156",
+      "headline": "Apple sube a USD 4,8 billones de capitalización tras caída de Nvidia",
+      "summary": "Tras el colapso de Nvidia, Apple incrementó su capitalización bursátil a USD 4,8 billones. Superó en USD 1,6 billón a su escolta Alphabet.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Apple",
+        "Capitalización bursátil",
+        "Acciones"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/apple-no-solo-es-la-empresa-mas-valiosa-le-saca-una-diferencia-record-a-sus-perseguidores/",
+      "source_datetime": "2026-12-16T17:22:14+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "158",
+      "headline": "Instrumentos locales permiten invertir en grandes tecnológicas de Wall Street",
+      "summary": "El mercado argentino ofrece instrumentos que permiten invertir simultáneamente en las grandes tecnológicas de Wall Street.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Cedear",
+        "Wall Street",
+        "Tecnológicas"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/las-7-magnificas-en-un-solo-cedear-3-fondos-para-entrar-a-wall-street-desde-argentina-y-cual-elegir/",
+      "source_datetime": "2026-12-16T09:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "162",
+      "headline": "Invertir será más difícil en 2027, según una gestora de activos",
+      "summary": "La economía mundial puede seguir creciendo, pero eso ya no garantiza que los mercados acompañen. El 2027 marcará una etapa diferente para los inversores.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Inversiones",
+        "Perspectivas 2027"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/por-que-invertir-sera-mas-dificil-en-2027-segun-una-de-las-mayores-gestoras-de-activos/",
+      "source_datetime": "2026-12-15T18:39:17+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "163",
+      "headline": "El FMI espera que reforma tributaria avance tras elecciones de 2027",
+      "summary": "El FMI espera que el próximo Gobierno encare la reforma tributaria en 2028. Según el staff report del organismo, las propuestas podrán avanzar luego de las elecciones presidenciales de 2027.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "FMI",
+        "Reforma tributaria"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-fmi-espera-que-el-proximo-gobierno-encare-la-reforma-tributaria-en-2028-aOPTH4j8IzgG",
+      "source_datetime": "2026-12-16T19:52:01+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "165",
+      "headline": "Gobierno lanzará licitaciones con recursos del FGS para fondear bancos",
+      "summary": "El Ministerio de Economía va a lanzar nuevas licitaciones para fondear a los bancos con recursos del FGS, tal como ya sucede para la colocación de créditos hipotecarios.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "BONOS"
+      ],
+      "tags": [
+        "FGS",
+        "Crédito",
+        "Licitaciones"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-gobierno-utilizara-fondos-de-la-anses-para-impulsar-el-credito-a-las-pymes-y-a-la-compra-de-autos/",
+      "source_datetime": "2026-12-16T16:25:55+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "166",
+      "headline": "JP Morgan advierte señales contrapuestas del Gobierno rumbo al año electoral",
+      "summary": "JP Morgan analizó los indicadores de la Argentina y advirtió sobre las señales contrapuestas que enfrenta el Gobierno de cara al próximo año electoral.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "JP Morgan",
+        "Año electoral"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/el-dato-de-milei-que-sorprende-a-jp-morgan-y-lo-deja-mejor-parado-que-a-mauricio-macri-y-cristina-kirchner/",
+      "source_datetime": "2026-12-15T13:11:55+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "167",
+      "headline": "Empleo privado registrado cae 0,1% mensual y suma 12 meses sin crecer",
+      "summary": "El nivel de ocupación privada registrada retrocedió 0,1% mensual y 1% interanual. Acumula 12 meses sin crecimiento. La industria y el comercio volvieron a mostrar caídas, mientras la construcción sumó siete meses consecutivos de expansión. Las expectativas empresariales de contratación permanecieron en terreno negativo.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Empleo",
+        "Construcción",
+        "Expectativas empresariales"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/el-empleo-privado-registrado-cayo-en-octubre-y-acumula-12-meses-sin-crecimiento-aaGPy4C9lOdH",
+      "source_datetime": "2026-12-16T18:01:44+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "169",
+      "headline": "Caputo busca USD 6.400 millones en organismos para vencimientos de 2027",
+      "summary": "El ministro de Economía pretende conseguir USD 6.400 millones del Banco Mundial, del BID, CAF y otros organismos crediticios el año que viene. También sostienen que aún podrán colocar USD 5.000 millones en el mercado de capitales local. Los vencimientos del año próximo rondan los USD 30.000 millones.",
+      "impact": "ALTO",
+      "asset_relevance": [
+        "BONOS",
+        "TASAS"
+      ],
+      "tags": [
+        "Deuda",
+        "Vencimientos 2027",
+        "Organismos internacionales",
+        "Caputo"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/cual-es-la-estrategia-que-caputo-le-presento-al-fmi-para-cubrir-vencimientos-por-casi-usd-30000-millones-en-2027/",
+      "source_datetime": "2026-12-16T15:21:53+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "170",
+      "headline": "Empresas del Merval salen a recomprar sus acciones propias",
+      "summary": "Empresas que cotizan en el Merval salieron a recomprar acciones propias, lo que se interpreta como señal de que sus managements las ven por debajo de lo que valen. El resultado de las recompras es dispar.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Merval",
+        "Recompra de acciones",
+        "Acciones argentinas"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/empresas-que-cotizan-en-el-merval-salieron-a-recomprar-sus-acciones-cuantos-millones-destinaron/",
+      "source_datetime": "2026-12-15T09:00:01+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "173",
+      "headline": "El empleo privado formal perdió 7.500 puestos en septiembre",
+      "summary": "El empleo privado formal perdió 7.500 puestos de trabajo en septiembre y acumula 16 meses consecutivos a la baja. El segmento de asalariados regulares cayó respecto de agosto y alcanzó su nivel más bajo en más de cuatro años.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Empleo",
+        "Mercado laboral",
+        "Asalariados registrados"
+      ],
+      "is_argentina": true,
+      "source_name": "Infobae Economía",
+      "source_url": "https://www.infobae.com/economia/2026/12/16/el-empleo-privado-formal-perdio-7500-puestos-de-trabajo-en-septiembre-y-lleva-16-meses-consecutivos-a-la-baja/",
+      "source_datetime": "2026-12-16T14:42:24+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "174",
+      "headline": "Algunas acciones superaron el 100% en el balance bursátil de 2026",
+      "summary": "El balance bursátil de 2026 deja un punto en común entre algunas de las inversiones más rentables del mercado argentino. Entre ellas, algunas acciones superaron el 100% de rendimiento.",
+      "impact": "MEDIO",
+      "asset_relevance": [
+        "ACCIONES"
+      ],
+      "tags": [
+        "Cedears",
+        "Acciones",
+        "Rendimiento anual"
+      ],
+      "is_argentina": true,
+      "source_name": "El Cronista",
+      "source_url": "https://www.cronista.com/finanzas-mercados/cedears-2026-estas-acciones-superaron-el-100-y-esto-es-lo-que-las-conecta/",
+      "source_datetime": "2026-12-15T09:00:00+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "176",
+      "headline": "Economía del conocimiento superó los US$ 10.000 millones en exportaciones",
+      "summary": "Las ventas al exterior de la economía del conocimiento alcanzaron US$ 10.493 millones, con una suba interanual de 10,2%, pero el empleo formal cayó 0,4%. Costa Rica desplazó a la Argentina en el ranking internacional, y otros competidores regionales reforzaron incentivos fiscales para atraer inversiones.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "Economía del conocimiento",
+        "Exportaciones",
+        "Empleo formal"
+      ],
+      "is_argentina": true,
+      "source_name": "Perfil Economía",
+      "source_url": "https://www.perfil.com/economia/la-economia-del-conocimiento-supero-los-us-10.000-millones-en-exportaciones-pero-se-cayo-el-empleo-aUNte8k9RL3R",
+      "source_datetime": "2026-12-16T13:12:26+00:00",
+      "status": "VALIDADO",
+      "verified": true,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "181",
+      "headline": "Gilts indexados del Reino Unido pagan intereses dos veces al año",
+      "summary": "Los index-linked treasury stocks son gilts emitidos por el Gobierno del Reino Unido. Pagan intereses dos veces al año y el monto está indexado al Retail Prices Index.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "BONOS"
+      ],
+      "tags": [
+        "Reino Unido",
+        "Gilts",
+        "Bonos indexados a inflación"
+      ],
+      "is_argentina": false,
+      "source_name": "Bank of England News",
+      "source_url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "source_datetime": "2026-12-16T14:30:00+00:00",
+      "status": "SIN CONFIRMAR",
+      "verified": false,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "185",
+      "headline": "China amplió cobertura de pensiones públicas desde 2010",
+      "summary": "El trabajo analiza la cobertura de los programas de seguro social de China y el valor promedio de los beneficios en renminbi, ajustado por inflación a precios de 2010, entre 2010 y 2025. La cobertura de pensiones públicas subió de alrededor de un tercio de la población elegible en 2010 a casi universal. Esas mejoras habrían contribuido a reducir la tasa de ahorro de los hogares y a elevar el consumo de los hogares como proporción del PIB.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "China",
+        "Seguridad social",
+        "Consumo de hogares"
+      ],
+      "is_argentina": false,
+      "source_name": "PIIE",
+      "source_url": "https://www.piie.com/research/piie-charts/2026/chinas-social-safety-net-has-expanded-coverage-and-benefits-2010-large",
+      "source_datetime": "2026-12-16T12:00:00+00:00",
+      "status": "SIN CONFIRMAR",
+      "verified": false,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "187",
+      "headline": "Reflexión sobre el ingreso de China a la OMC a 25 años",
+      "summary": "Una reflexión por el 25.º aniversario del ingreso de China a la OMC menciona la evaluación de Pascal Lamy, involucrado en la negociación de ese ingreso. El autor sostiene que la decisión de Estados Unidos de apoyar el ingreso de China fue correcta, dada la transformación que se produjo.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "NO_APLICA"
+      ],
+      "tags": [
+        "China",
+        "OMC",
+        "Comercio internacional"
+      ],
+      "is_argentina": false,
+      "source_name": "PIIE",
+      "source_url": "https://www.piie.com/commentary/speeches-papers/2026/further-reflections-25th-anniversary-chinas-accession-wto",
+      "source_datetime": "2026-12-16T12:00:00+00:00",
+      "status": "SIN CONFIRMAR",
+      "verified": false,
+      "evidencia_source_snippet": ""
+    },
+    {
+      "id_referencia": "188",
+      "headline": "Déficit comercial cambió poco, pero su composición se modificó",
+      "summary": "El déficit comercial como proporción del PIB cambió poco, pero su composición cambió de forma marcada: hacia las importaciones que alimentan el auge de la IA y alejándose del resto. El autor se pregunta si el déficit comercial habría sido mucho menor sin el auge de la IA.",
+      "impact": "BAJO",
+      "asset_relevance": [
+        "DOLAR"
+      ],
+      "tags": [
+        "Déficit comercial",
+        "Importaciones",
+        "Inteligencia artificial"
+      ],
+      "is_argentina": false,
+      "source_name": "PIIE",
+      "source_url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit",
+      "source_datetime": "2026-12-15T14:16:00+00:00",
+      "status": "SIN CONFIRMAR",
+      "verified": false,
+      "evidencia_source_snippet": ""
+    }
+  ],
+  "unverified_claims": [],
+  "missing_official_data": [],
+  "sources_consulted": [
+    "https://www.cronista.com/finanzas-mercados/pese-a-la-baja-de-la-inflacion-volvieron-a-subir-las-tasas-como-impacta-en-plazos-fijos-y-creditos/",
+    "https://www.lanacion.com.ar/economia/actualizacion-de-la-banda-cambiaria-a-cuanto-puede-llegar-el-dolar-en-enero-sin-intervencion-del-nid16122026/",
+    "https://www.perfil.com/economia/el-fmi-puso-limites-a-las-intervenciones-en-el-dolar-y-pidio-que-no-se-use-como-ancla-contra-la-inflacion-aR9ub5V0PJX5",
+    "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
+    "https://www.cronista.com/finanzas-mercados/el-bcra-compro-cifra-mas-alta-de-dolares-en-dos-meses-y-ya-acumula-us-17000-millones-en-2026/",
+    "https://www.perfil.com/economia/el-riesgo-pais-perforo-los-900-puntos-pero-la-baja-todavia-tiene-sabor-a-poco-aGuAE4F69sWu",
+    "https://www.ambito.com/economia/la-actividad-empresarial-eeuu-se-desacelera-diciembre-y-la-produccion-manufacturera-se-contrae-n6356575",
+    "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/",
+    "https://www.lanacion.com.ar/economia/elogios-advertencias-por-el-dolar-y-riesgo-2027-que-dice-la-letra-chica-de-la-ultima-revision-del-nid16122026/",
+    "https://www.perfil.com/mas-perfil/rdeco-como-pueden-influir-las-compras-de-reservas-del-bcra-en-la-estabilidad-cambiaria-a0em18f3xgdl",
+    "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/",
+    "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-jueves-17-de-diciembre-con-el-mep-y-el-ccl/",
+    "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-16-de-diciembre-con-el-mep-y-el-ccl/",
+    "https://www.perfil.com/economia/tras-la-renovacion-del-swap-con-ee.-uu.-caputo-negocia-una-recompra-de-deuda-para-bajar-el-riesgo-pais-aibmc9I8sgix",
+    "https://www.perfil.com/economia/el-mensaje-de-washington-a-luis-caputo-sin-credito-externo-en-2027-el-plan-exige-reordenar-la-deuda-anqqP9O1xuky",
+    "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-martes-15-de-diciembre-con-el-mep-y-el-ccl/",
+    "https://www.infobae.com/economia/2026/12/17/inflacion-de-servicios-cuanto-aumentaron-los-rubros-que-mas-presionan-en-el-bolsillo-de-los-argentinos-en-el-ultimo-ano/",
+    "https://www.perfil.com/economia/el-banco-central-compro-usd-276-millones-en-dos-ruedas-y-diciembre-ya-roza-el-total-de-compras-de-noviembre-at52T4l65Blr",
+    "https://www.ambito.com/economia/la-cepal-volvio-recortar-su-proyeccion-crecimiento-argentina-y-preve-una-suba-del-19-la-region-n6356518",
+    "https://www.lanacion.com.ar/economia/contra-el-reloj-electoral-la-materia-pendiente-del-equipo-economico-de-milei-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/17/el-fmi-preve-que-la-economia-argentina-crecera-3-en-2027-cuales-serian-los-tres-motores-del-repunte/",
+    "https://www.lanacion.com.ar/economia/el-presidente-del-bid-elogio-los-logros-del-gobierno-aunque-advirtio-que-el-crecimiento-todavia-no-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/16/pampa-energia-consiguio-usd-1585-millones-de-organismos-multilaterales-y-bancos-para-hacer-la-mayor-fabrica-de-urea-de-la-region/",
+    "https://www.lanacion.com.ar/economia/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-tras-la-confirmacion-del-swap-con-el-tesoro-de-nid16122026/",
+    "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-jueves-17-de-diciembre/",
+    "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/",
+    "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-miercoles-16-de-diciembre/",
+    "https://www.ambito.com/economia/dolar-brasil-el-mercado-preve-una-baja-2027-pero-advierte-los-riesgos-el-real-n6356323",
+    "https://www.infobae.com/america/america-latina/2026/12/16/los-industriales-preven-que-el-crecimiento-de-brasil-en-2027-sera-el-menor-en-siete-anos/",
+    "https://www.cronista.com/finanzas-mercados/los-bonos-cer-rinden-mas-por-que-suben-las-tasas-y-que-recomienda-el-mercado/",
+    "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-martes-15-de-diciembre/",
+    "https://www.lanacion.com.ar/economia/el-bcra-acelera-la-compra-de-reservas-y-esta-a-un-paso-de-cumplir-su-meta-maxima-nid16122026/",
+    "https://www.perfil.com/economia/tras-confirmarse-la-recesion-en-el-tercer-trimestre-del-ano-la-economia-terminaria-2026-practicamente-estancada-ae5kO6z1E7QD",
+    "https://www.lanacion.com.ar/economia/la-economia-cayo-16-en-el-tercer-trimestre-y-se-confirmo-la-recesion-tecnica-nid16122026/",
+    "https://www.perfil.com/economia/segun-el-indec-la-economia-entro-en-recesion-tras-caer-en-el-tercer-trimestre-del-ano-ayPmQ2m63kbi",
+    "https://www.lanacion.com.ar/economia/los-salarios-privados-registrados-perdieron-contra-la-inflacion-en-octubre-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/16/los-salarios-registrados-aumentaron-21-en-octubre-y-perdieron-contra-la-inflacion/",
+    "https://www.infobae.com/economia/2026/12/16/a-cuanto-habria-llegado-la-inflacion-de-noviembre-con-el-nuevo-indice-de-precios-que-el-gobierno-postergo/",
+    "https://www.cronista.com/finanzas-mercados/dolar-hoy-y-dolar-blue-hoy-cual-es-la-cotizacion-del-miercoles-16-de-diciembre-minuto-a-minuto/",
+    "https://www.cronista.com/finanzas-mercados/super-dolar-global-que-estrategias-de-cobertura-recomiendan-en-el-mercado/",
+    "https://www.infobae.com/economia/2026/12/16/el-riesgo-pais-de-la-argentina-cae-en-respuesta-a-la-renovacion-del-swap-con-el-tesoro-de-eeuu/",
+    "https://www.ambito.com/economia/los-intereses-deuda-que-el-gobierno-no-cuenta-el-resultado-fiscal-representan-el-15-del-pbi-segun-el-fmi-n6356613",
+    "https://www.ambito.com/economia/el-jefe-del-bid-respaldo-javier-milei-otros-us6000-millones-pero-advirtio-el-crecimiento-todavia-no-llego-n6356708",
+    "https://www.ambito.com/economia/fmi-el-tratamiento-la-reforma-tributaria-se-posterga-2028-y-subira-la-carga-fiscal-algunos-sectores-n6356411",
+    "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636",
+    "https://www.ambito.com/economia/el-salario-registrado-volvio-perder-terreno-contra-la-inflacion-octubre-n6356637",
+    "https://www.perfil.com/economia/los-salarios-perdieron-contra-la-inflacion-de-octubre-segun-el-indec-aVnXd2a9C2rk",
+    "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
+    "https://www.perfil.com/mas-perfil/rdeco-es-muy-dificil-sostener-el-empleo-la-preocupacion-de-una-empresaria-industrial-por-la-situacion-de-las-pymes-aI1ev0F7557c",
+    "https://www.lanacion.com.ar/economia/negocios/un-grupo-invierte-us500-millones-para-expandir-sus-negocios-en-la-argentina-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/",
+    "https://www.cronista.com/finanzas-mercados/vaca-muerta-marca-record-pero-wall-street-castiga-a-las-acciones-energeticas-que-condiciona-la-rentabilidad/",
+    "https://www.infobae.com/economia/2026/12/16/scott-bessent-respaldo-otra-vez-al-gobierno-milei-es-unico-llego-con-una-agenda-radical-y-mantuvo-el-rumbo/",
+    "https://www.perfil.com/economia/el-fmi-traslada-al-proximo-gobierno-un-mayor-recorte-en-los-subsidios-energeticos-aPBng5D3UrXi",
+    "https://www.infobae.com/economia/2026/12/16/el-presidente-del-bid-defendio-el-rumbo-economico-de-milei-pero-aseguro-que-el-crecimiento-aun-no-llego/",
+    "https://www.lanacion.com.ar/economia/bessent-elogio-a-milei-y-explico-las-razones-por-las-que-eeuu-decidio-extender-el-swap-con-la-nid16122026/",
+    "https://www.perfil.com/mas-perfil/rdeco-cuanto-pagan-las-pymes-en-ingresos-brutos-y-tasas-municipales-aN0dj4o3Eh79",
+    "https://www.cronista.com/finanzas-mercados/cae-el-riesgo-pais-y-suben-los-bonos-argentinos-tras-guinos-de-bessent-que-espera-ahora-el-mercado/",
+    "https://www.infobae.com/economia/2026/12/16/se-agrava-la-crisis-de-una-lactea-de-santa-fe-fracaso-la-negociacion-que-buscaba-reactivar-dos-plantas-paradas/",
+    "https://www.perfil.com/economia/canada-freno-una-venta-de-un-proyecto-de-litio-en-salta-a-capitales-chinos-y-dejo-una-deuda-con-la-provincia-asAMd2E9WG0k",
+    "https://www.lanacion.com.ar/economia/banco-central-uno-solo-objetivo-pero-que-objetivo-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/16/el-dolar-bajo-por-segundo-dia-cuales-son-los-cuatro-factores-de-corto-plazo-que-favorecen-la-renovada-calma-cambiaria/",
+    "https://www.infobae.com/america/america-latina/2026/12/16/el-banco-central-de-paraguay-preve-que-el-pbi-se-desacelere-al-35-en-2027/",
+    "https://www.cronista.com/finanzas-mercados/el-bcra-volvio-a-comprar-dolares-y-las-reservas-superaron-los-us-50000-millones/",
+    "https://www.infobae.com/economia/2026/12/16/para-luciano-laspina-la-economia-argentina-encontro-un-piso-y-marco-el-requisito-clave-para-crecer-en-2027/",
+    "https://www.perfil.com/economia/el-fmi-volvio-a-presionar-a-caputo-para-que-actualice-la-medicion-de-la-inflacion-abdsc4f8nK2L",
+    "https://www.cronista.com/finanzas-mercados/las-acciones-recuperan-terreno-cuanto-puede-durar-el-rebote-y-las-que-tienen-mas-potencial/",
+    "https://www.perfil.com/economia/el-riesgo-pais-a-punto-de-perforar-los-900-puntos-tras-las-senales-de-respaldo-financiero-de-ee.uu.-a7bLt6z0Z0jo",
+    "https://www.cronista.com/finanzas-mercados/bajo-del-riesgo-pais-expectativa-por-la-ayuda-de-bessent-les-dio-aire-a-los-bonos-y-acciones/",
+    "https://www.cronista.com/finanzas-mercados/el-mercado-ve-a-milei-y-a-la-oposicion-empatados-que-descuentan-los-bonos/",
+    "https://www.infobae.com/economia/2026/12/16/el-consumo-de-carne-vacuna-cayo-109-en-el-ano-y-toco-el-nivel-mas-bajo-de-las-ultimas-dos-decadas/",
+    "https://www.infobae.com/economia/2026/12/16/la-produccion-local-de-autos-perdio-la-mitad-de-su-participacion-en-tres-anos-los-modelos-argentinos-mas-perjudicados/",
+    "https://www.cronista.com/finanzas-mercados/blindar-la-cartera-en-dolares-que-ons-elegir-ante-el-riesgo-electoral/",
+    "https://www.cronista.com/finanzas-mercados/la-dolarizacion-avanza-que-activos-eligen-los-inversores-para-cubrirse/",
+    "https://www.infobae.com/economia/2026/12/16/para-el-analista-javier-timerman-el-2027-no-va-a-ser-un-ano-tranquilo-ni-de-boom-economico/",
+    "https://www.infobae.com/economia/2026/12/16/que-es-un-swap-de-monedas-y-como-funcionara-el-acuerdo-por-usd-20000-millones-que-renovaron-la-argentina-y-eeuu/",
+    "https://www.cronista.com/finanzas-mercados/la-tesis-de-artana-sobre-el-dolar-por-que-una-suba-podria-proteger-a-la-economia-argentina-de-un-shock-externo/",
+    "https://www.cronista.com/finanzas-mercados/las-siete-magnificas-pierden-75-en-dolares-en-2026-pero-una-de-ellas-gana-casi-23/",
+    "https://www.cronista.com/finanzas-mercados/jp-morgan-espera-un-dolar-fuerte-para-2027-argentina-en-otro-partido/",
+    "https://www.ambito.com/economia/kristalina-georgieva-celebro-los-avances-argentina-la-revision-del-fmi-n6356761",
+    "https://www.ambito.com/economia/el-empleo-privado-formal-cayo-16-mes-seguido-septiembre-ese-lapso-se-perdieron-casi-180000-puestos-n6356624",
+    "https://www.ambito.com/economia/la-industria-volvio-utilizar-menos-del-60-su-capacidad-instalada-octubre-segun-el-indec-n6356660",
+    "https://www.perfil.com/mas-perfil/rdeco-por-que-las-pymes-reclaman-actualizar-los-montos-minimos-para-ser-agentes-de-retencion-aobh39m33IIa",
+    "https://www.perfil.com/mas-perfil/rdeco-empresarias-analizaron-el-impacto-de-la-reforma-laboral-en-las-pequenas-y-medianas-empresas-ajCD51C6J3pl",
+    "https://www.infobae.com/economia/2026/12/17/cupo-de-autos-hibridos-y-electricos-2027-dieron-a-conocer-cuantos-autos-podra-traer-cada-marca-con-una-reduccion-para-las-lineas-chinas/",
+    "https://www.lanacion.com.ar/economia/campo/vacunos-abundante-oferta-y-bajas-en-el-mercado-agroganadero-de-canuelas-nid16122026/",
+    "https://www.infobae.com/economia/2026/12/17/cuanto-se-ahorra-el-gobierno-con-la-suspension-de-las-paso-y-el-factor-economico-detras-de-la-decision-politica/",
+    "https://www.perfil.com/mas-perfil/rdeco-por-que-el-swap-con-estados-unidos-no-alcanzo-para-cambiar-las-expectativas-de-los-inversores-aaGQF1H11ff1",
+    "https://www.perfil.com/economia/pampa-energia-consiguio-el-segundo-mayor-credito-para-un-proyecto-privado-para-industrializar-vaca-muerta-aAuUc9x0IpvG",
+    "https://www.infobae.com/economia/2026/12/16/volvio-a-caer-el-uso-de-las-maquinas-en-la-industria-y-cuatro-sectores-operan-por-debajo-del-50/",
+    "https://www.perfil.com/mas-perfil/el-credito-es-demasiado-caro-y-es-imposible-el-repago-en-rdeco-advirtieron-sobre-las-dificultades-de-las-pymes-aybVQ8k9vNoM",
+    "https://www.infobae.com/economia/2026/12/16/la-bolsa-portena-sube-por-sexta-rueda-consecutiva-luego-del-respaldo-financiero-del-tesoro-de-eeuu-y-el-fmi/",
+    "https://www.lanacion.com.ar/economia/el-empleo-privado-en-blanco-volvio-a-caer-en-septiembre-y-acumula-16-meses-de-retroceso-nid16122026/",
+    "https://www.cronista.com/finanzas-mercados/la-city-elige-las-cuatro-acciones-argentinas-definitivas-para-2027-se-viene-el-rebote/",
+    "https://www.perfil.com/mas-perfil/rdeco-la-industria-utilizo-el-593-de-su-capacidad-instalada-y-sigue-sin-recuperar-dinamismo-aBGIX0n08Z2k",
+    "https://www.infobae.com/economia/2026/12/16/la-caida-de-empresas-no-da-tregua-ya-son-31-meses-consecutivos-de-retroceso-y-ninguna-provincia-muestra-mejoras/",
+    "https://www.lanacion.com.ar/economia/evasion-ingresos-brutos-e-impuestos-distorsivos-la-reforma-impositiva-que-asoma-en-el-ultimo-informe-nid16122026/",
+    "https://www.cronista.com/finanzas-mercados/amplian-la-emision-del-cedear-de-nvidia-por-aumento-de-la-demanda-en-la-bolsa-local/",
+    "https://www.cronista.com/finanzas-mercados/el-credito-tiene-muchisimo-espacio-para-crecer-en-la-argentina-la-apuesta-del-ceo-de-un-banco-digital/",
+    "https://www.perfil.com/economia/industria-el-uso-de-la-capacidad-instalada-cayo-al-593-en-octubre-aSV0k9v80wKG",
+    "https://www.infobae.com/economia/2026/12/16/apple-no-solo-es-la-empresa-mas-valiosa-le-saca-una-diferencia-record-a-sus-perseguidores/",
+    "https://www.cronista.com/finanzas-mercados/las-7-magnificas-en-un-solo-cedear-3-fondos-para-entrar-a-wall-street-desde-argentina-y-cual-elegir/",
+    "https://www.cronista.com/finanzas-mercados/por-que-invertir-sera-mas-dificil-en-2027-segun-una-de-las-mayores-gestoras-de-activos/",
+    "https://www.perfil.com/economia/el-fmi-espera-que-el-proximo-gobierno-encare-la-reforma-tributaria-en-2028-aOPTH4j8IzgG",
+    "https://www.infobae.com/economia/2026/12/16/el-gobierno-utilizara-fondos-de-la-anses-para-impulsar-el-credito-a-las-pymes-y-a-la-compra-de-autos/",
+    "https://www.cronista.com/finanzas-mercados/el-dato-de-milei-que-sorprende-a-jp-morgan-y-lo-deja-mejor-parado-que-a-mauricio-macri-y-cristina-kirchner/",
+    "https://www.perfil.com/economia/el-empleo-privado-registrado-cayo-en-octubre-y-acumula-12-meses-sin-crecimiento-aaGPy4C9lOdH",
+    "https://www.infobae.com/economia/2026/12/16/cual-es-la-estrategia-que-caputo-le-presento-al-fmi-para-cubrir-vencimientos-por-casi-usd-30000-millones-en-2027/",
+    "https://www.cronista.com/finanzas-mercados/empresas-que-cotizan-en-el-merval-salieron-a-recomprar-sus-acciones-cuantos-millones-destinaron/",
+    "https://www.infobae.com/economia/2026/12/16/el-empleo-privado-formal-perdio-7500-puestos-de-trabajo-en-septiembre-y-lleva-16-meses-consecutivos-a-la-baja/",
+    "https://www.cronista.com/finanzas-mercados/cedears-2026-estas-acciones-superaron-el-100-y-esto-es-lo-que-las-conecta/",
+    "https://www.perfil.com/economia/la-economia-del-conocimiento-supero-los-us-10.000-millones-en-exportaciones-pero-se-cayo-el-empleo-aUNte8k9RL3R",
+    "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "https://www.piie.com/research/piie-charts/2026/chinas-social-safety-net-has-expanded-coverage-and-benefits-2010-large",
+    "https://www.piie.com/commentary/speeches-papers/2026/further-reflections-25th-anniversary-chinas-accession-wto",
+    "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+  ]
+}
