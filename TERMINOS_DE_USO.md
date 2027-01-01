@@ -26,7 +26,7 @@ En la maxima medida permitida por ley, La Gran Crisis y sus responsables no resp
 ## 8. Solicitudes de correccion y opt-out
 Si una fuente o titular de derechos solicita exclusion, el sitio puede aplicar opt-out operativo y remover dicha fuente de ingest automaticamente en la siguiente corrida, sin redeploy.
 
-Canal de contacto recomendado para solicitudes: legal@lagrancrisis.example
+Canal de contacto recomendado para solicitudes: contacto@lagrancrisis.com
 
 ## 9. Jurisdiccion
 Estos terminos se interpretan conforme las leyes de la Republica Argentina. Toda controversia sera sometida a tribunales competentes de la Ciudad Autonoma de Buenos Aires, salvo norma imperativa en contrario.
