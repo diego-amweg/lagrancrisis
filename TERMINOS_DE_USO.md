@@ -1,6 +1,6 @@
 # Terminos de uso de La Gran Crisis
 
-Ultima actualizacion: 2026-04-28
+Ultima actualizacion: 2027-01-01
 
 ## 1. Naturaleza del servicio
 La Gran Crisis es un servicio informativo y de analisis editorial. El contenido se publica con fines periodisticos e informativos y no constituye asesoramiento financiero, legal, impositivo ni de inversion.
@@ -33,3 +33,6 @@ Estos terminos se interpretan conforme las leyes de la Republica Argentina. Toda
 
 ## 10. Cambios en los terminos
 La Gran Crisis puede modificar estos terminos en cualquier momento. La version vigente es la publicada en esta misma ruta.
+
+## 11. Medición de visitas
+El sitio usa Google Analytics, que emplea cookies, para contar las visitas y saber qué páginas se leen.
