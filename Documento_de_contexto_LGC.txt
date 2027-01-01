@@ -157,6 +157,12 @@
           01/04/2026, por mes, con los faltantes documentados marcados. Se genera junto con la portada
           (src/builder.py, update_archive_page, y templates/archivo.html.j2), así que se actualiza sola
           con cada edición. Las ediciones ya publicadas no se tocaron.
+        - Se agrega el contador de visitas: Google Analytics, el mismo identificador que usa el Ranking
+          (G-MZL6TM1CLP). Se define en un solo lugar (GOOGLE_ANALYTICS_ID, en src/builder.py) y
+          add_visit_counter lo pone en todas las páginas que se generan: portada, historial, ediciones,
+          días sin edición y página de respaldo. También se agregó a las ediciones ya publicadas, sin
+          cambiar nada más en ellas. La página de Términos de uso no lo lleva. En Google Analytics, las
+          visitas del Diario se separan de las del Ranking por el nombre de host (daily.lagrancrisis.com).
     </decisiones_tomadas>
 
     <estado_ediciones>

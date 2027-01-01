@@ -212,6 +212,24 @@ def test_si_falla_el_historial_la_portada_se_actualiza_igual(monkeypatch, tmp_pa
     assert "2027/01/01/" in builder.update_index_page("2027-01-01").read_text(encoding="utf-8")
 
 
+def test_todas_las_paginas_llevan_el_contador_una_sola_vez(monkeypatch, tmp_path):
+    from src import builder
+    monkeypatch.setattr(builder, "GOOGLE_ANALYTICS_ID", "G-PRUEBA")
+    monkeypatch.setattr(builder, "DOCS_DIR", tmp_path / "docs")
+    dia = tmp_path / "docs/2027/01/01/index.html"
+    builder.render_daily_page({"date": "2027-01-01", "resumen_ejecutivo": "Resumen."}, dia)
+    builder.render_fallback_page("2027-01-01", "error", tmp_path / "respaldo.html")
+    builder.render_missing_page("2027-01-01", "motivo", tmp_path / "faltante.html")
+    builder.update_index_page("2027-01-01")
+    paginas = [dia, tmp_path / "respaldo.html", tmp_path / "faltante.html",
+               tmp_path / "docs/index.html", tmp_path / "docs/archivo/index.html"]
+    for pagina in paginas:
+        html = pagina.read_text(encoding="utf-8")
+        assert html.count("googletagmanager.com/gtag/js?id=G-PRUEBA") == 1, pagina
+        assert html.index("googletagmanager.com") < html.index("</head>")
+        assert builder.add_visit_counter(html) == html
+
+
 # --- Sin relleno, sin comentarios internos y sin noticias vacías (23/11/2026) ---
 
 def test_resumen_corto_no_se_rellena():

@@ -20,6 +20,10 @@ DOCS_DIR = Path("docs")
 
 logger = logging.getLogger(__name__)
 
+# Contador de visitas (Google Analytics). El identificador se define solo acá:
+# es el mismo que usa ranking.lagrancrisis.com. Vacío = sin contador.
+GOOGLE_ANALYTICS_ID = "G-MZL6TM1CLP"
+
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -53,6 +57,25 @@ def _enrich_is_argentina(items: List[Dict]) -> List[Dict]:
             )
         enriched.append(item)
     return enriched
+
+
+def add_visit_counter(html: str) -> str:
+    """
+    Agrega el contador de visitas antes de </head>, una sola vez por página.
+    Lo usan todas las páginas que se generan acá, incluidas las de respaldo.
+    """
+    if not GOOGLE_ANALYTICS_ID or "https://www.googletagmanager.com/gtag/js?id=" in html:
+        return html
+    counter = f"""  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={GOOGLE_ANALYTICS_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{GOOGLE_ANALYTICS_ID}');
+  </script>
+"""
+    return html.replace("</head>", counter + "</head>", 1)
 
 
 def render_daily_page(data: Dict, output_path: Path) -> Path:
@@ -101,7 +124,7 @@ def render_daily_page(data: Dict, output_path: Path) -> Path:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html_output)
+        f.write(add_visit_counter(html_output))
     
     return output_path
 
@@ -144,7 +167,7 @@ def update_index_page(today_date: str) -> Path:
     
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     with open(index_path, "w", encoding="utf-8") as f:
-        f.write(html_output)
+        f.write(add_visit_counter(html_output))
     
     # El historial se actualiza junto con la portada. Si fallara, la edición del día sale igual.
     try:
@@ -193,7 +216,7 @@ def update_archive_page(history_entries: List[Dict]) -> Path:
     archive_path = DOCS_DIR / "archivo" / "index.html"
     archive_path.parent.mkdir(parents=True, exist_ok=True)
     with open(archive_path, "w", encoding="utf-8") as f:
-        f.write(html_output)
+        f.write(add_visit_counter(html_output))
     
     return archive_path
 
@@ -272,7 +295,7 @@ def render_fallback_page(date: str, error_msg: str, output_path: Path) -> Path:
     
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(add_visit_counter(html))
     
     return output_path
 
@@ -312,7 +335,7 @@ def render_missing_page(date: str, reason: str, output_path: Path) -> Path:
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(add_visit_counter(html))
 
     return output_path
 
