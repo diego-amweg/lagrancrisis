@@ -182,6 +182,36 @@ def test_portada_no_retrocede_al_reprocesar_un_dia_viejo(monkeypatch, tmp_path):
     assert capturado["latest"] == "2026/11/22/"
 
 
+def test_historial_lista_todas_las_ediciones_por_mes(monkeypatch, tmp_path):
+    from src import builder
+    for fecha in ("2026/04/01", "2026/08/15", "2026/12/31", "2027/01/01"):
+        (tmp_path / "docs" / fecha).mkdir(parents=True)
+        (tmp_path / "docs" / fecha / "index.html").write_text("x", encoding="utf-8")
+    (tmp_path / "docs/2026/08/15/data.json").write_text('{"status": "missing_documented"}', encoding="utf-8")
+    monkeypatch.setattr(builder, "DOCS_DIR", tmp_path / "docs")
+    builder.update_index_page("2027-01-01")
+    html = (tmp_path / "docs/archivo/index.html").read_text(encoding="utf-8")
+    esperado = ["Enero de 2027", "/2027/01/01/", "Viernes 1", "Diciembre de 2026", "/2026/12/31/",
+                "Agosto de 2026", "/2026/08/15/", "Faltante documentado", "Abril de 2026", "/2026/04/01/"]
+    posiciones = [html.index(texto) for texto in esperado]
+    assert posiciones == sorted(posiciones)
+    assert html.count("Faltante documentado") == 1
+    assert "desde el 1 de abril de 2026" in html
+
+
+def test_si_falla_el_historial_la_portada_se_actualiza_igual(monkeypatch, tmp_path):
+    from src import builder
+    (tmp_path / "docs/2027/01/01").mkdir(parents=True)
+    (tmp_path / "docs/2027/01/01/index.html").write_text("x", encoding="utf-8")
+    monkeypatch.setattr(builder, "DOCS_DIR", tmp_path / "docs")
+
+    def falla(entries):
+        raise OSError("sin lugar")
+
+    monkeypatch.setattr(builder, "update_archive_page", falla)
+    assert "2027/01/01/" in builder.update_index_page("2027-01-01").read_text(encoding="utf-8")
+
+
 # --- Sin relleno, sin comentarios internos y sin noticias vacías (23/11/2026) ---
 
 def test_resumen_corto_no_se_rellena():

@@ -4,6 +4,7 @@
 # FIX: Usar paths relativos en lugar de absolutos para que funcionen localmente
 
 import json
+import logging
 from html import escape
 import os
 from datetime import datetime
@@ -16,6 +17,12 @@ from jinja2 import Environment, FileSystemLoader, TemplateNotFound
 TEMPLATES_DIR = Path("templates")
 STATIC_DIR = Path("static")
 DOCS_DIR = Path("docs")
+
+logger = logging.getLogger(__name__)
+
+DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+         "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 
 def _enrich_is_argentina(items: List[Dict]) -> List[Dict]:
@@ -139,7 +146,56 @@ def update_index_page(today_date: str) -> Path:
     with open(index_path, "w", encoding="utf-8") as f:
         f.write(html_output)
     
+    # El historial se actualiza junto con la portada. Si fallara, la edición del día sale igual.
+    try:
+        update_archive_page(history_entries)
+    except Exception as e:
+        logger.error(f"✗ No se pudo actualizar el historial: {type(e).__name__}: {e}")
+    
     return index_path
+
+
+def update_archive_page(history_entries: List[Dict]) -> Path:
+    """
+    Genera el historial (docs/archivo/index.html): todas las ediciones agrupadas por mes,
+    de la más nueva a la más vieja. Recibe las entradas de _scan_history().
+    """
+    meses: List[Dict] = []
+    primera = None
+    for entry in history_entries:
+        try:
+            fecha = datetime.strptime(entry["url"], "%Y/%m/%d/")
+        except ValueError:
+            continue  # carpeta que no es una fecha
+        nombre_mes = f"{MESES[fecha.month - 1].capitalize()} de {fecha.year}"
+        if not meses or meses[-1]["nombre"] != nombre_mes:
+            meses.append({"nombre": nombre_mes, "dias": []})
+        meses[-1]["dias"].append({
+            "url": entry["url"],
+            "nombre": f"{DIAS[fecha.weekday()]} {fecha.day}",
+            "sin_edicion": entry["missing_documented"],
+        })
+        primera = fecha
+    
+    env = Environment(
+        loader=FileSystemLoader(str(TEMPLATES_DIR)),
+        autoescape=True,
+        trim_blocks=True,
+        lstrip_blocks=True
+    )
+    html_output = env.get_template("archivo.html.j2").render(
+        meses=meses,
+        desde=f"{primera.day} de {MESES[primera.month - 1]} de {primera.year}" if primera else "",
+        site_name="La Gran Crisis",
+        tagline="Los datos no entran en pánico",
+    )
+    
+    archive_path = DOCS_DIR / "archivo" / "index.html"
+    archive_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(archive_path, "w", encoding="utf-8") as f:
+        f.write(html_output)
+    
+    return archive_path
 
 
 def _scan_history() -> List[Dict]:

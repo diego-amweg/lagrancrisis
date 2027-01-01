@@ -1,5 +1,5 @@
 <contexto_fundacional>
-<!-- Diario de La Gran Crisis (daily.lagrancrisis.com). Actualizado: 26/11/2026. -->
+<!-- Diario de La Gran Crisis (daily.lagrancrisis.com). Actualizado: 01/01/2027. -->
 
   <memoria_semantica>
 
@@ -152,6 +152,11 @@
           "Procesamiento temporalmente no disponible, volvé en unos minutos").
         - Se hacen cumplir en el código los límites de 900 caracteres del resumen ejecutivo y de 700 de
           cada noticia (antes solo se le pedían a la IA: 62 de 185 ediciones pasaban los 900).
+      - 01/01/2027:
+        - El enlace "Historial" del pie lleva a /archivo/, que ahora existe: todas las ediciones desde el
+          01/04/2026, por mes, con los faltantes documentados marcados. Se genera junto con la portada
+          (src/builder.py, update_archive_page, y templates/archivo.html.j2), así que se actualiza sola
+          con cada edición. Las ediciones ya publicadas no se tocaron.
     </decisiones_tomadas>
 
     <estado_ediciones>
@@ -169,7 +174,6 @@
       - Comprobar que el correo de aviso de error le llega al usuario (prueba: correr la edición diaria a mano
         con la fecha "x"; tiene que fallar enseguida y mandar el correo).
       - Borrar las ramas insumos-atrasadas y prueba-recuperacion (ya no quedan atrasadas por armar).
-      - El enlace "Historial" del pie de las páginas de cada día apunta a /archivo/, que no existe.
     </proximo_hito>
 
     <solucion_de_problemas_comunes>

@@ -1,0 +1,50 @@
+{# Archivo: templates/archivo.html.j2 #}
+{# Historial: todas las ediciones, por mes, de la más nueva a la más vieja #}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site_name }} | Historial</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&family=Cinzel:wght@600;700;800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <style>
+    .historial-intro { text-align: center; margin-bottom: 2.5rem; }
+    .historial-mes { margin-bottom: 2.5rem; }
+    .historial-mes h2 { font-family: var(--font-mono); font-size: 1.3rem; border-bottom: 1px solid var(--ink); padding-bottom: 0.4rem; margin-bottom: 0.8rem; }
+    .historial-mes ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 0.2rem 1.2rem; }
+    .historial-mes a { display: block; padding: 0.4rem 0; color: var(--accent); text-decoration: none; font-family: var(--font-mono); font-size: 0.95rem; }
+    .historial-mes a:hover { text-decoration: underline; }
+    .historial-mes .sin-edicion a { color: var(--muted); }
+    .historial-mes small { display: block; font-size: 0.75rem; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <h1>{{ site_name }}</h1>
+    <p class="tagline">{{ tagline }}</p>
+  </header>
+  <main>
+    <div class="historial-intro">
+      <h2>Historial</h2>
+      {% if desde %}
+      <p>Todas las ediciones desde el {{ desde }}.</p>
+      {% endif %}
+    </div>
+    {% for mes in meses %}
+    <section class="historial-mes">
+      <h2>{{ mes.nombre }}</h2>
+      <ul>
+        {% for dia in mes.dias %}
+        <li{% if dia.sin_edicion %} class="sin-edicion"{% endif %}><a href="/{{ dia.url }}">{{ dia.nombre }}{% if dia.sin_edicion %}<small>Faltante documentado</small>{% endif %}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </main>
+
+  <footer>
+    <p><a href="/">← Inicio</a> | <a href="/TERMINOS_DE_USO.html">Términos de uso</a></p>
+  </footer>
+</body>
+</html>

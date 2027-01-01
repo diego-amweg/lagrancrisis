@@ -63,8 +63,8 @@ def main() -> int:
             continue
         if _correr([sys.executable, "scripts/edicion_completa.py", fecha]) != 0:
             estado["incompletas"] = sorted(set(estado["incompletas"]) | {fecha})
-        # La portada la actualiza la edición diaria; acá solo se guarda la carpeta del día.
-        subprocess.call(["git", "checkout", "--", "docs/index.html"], cwd=ROOT)
+        # La portada y el historial los actualiza la edición diaria; acá solo se guarda la carpeta del día.
+        subprocess.call(["git", "checkout", "--", "docs/index.html", "docs/archivo/index.html"], cwd=ROOT)
         subprocess.call(["git", "add", str(_carpeta(fecha))], cwd=ROOT)
         subprocess.call(["git", "commit", "-q", "-m", f"Diario: edición atrasada {fecha} (reprocesada)"], cwd=ROOT)
         hechas += 1
